@@ -1,5 +1,6 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '')
-export const AUTHOR = process.env.NEXT_PUBLIC_AUTHOR_NAME || 'Firdhan'
+export const DESIGNER = process.env.NEXT_PUBLIC_DESIGNER_NAME || 'Gerdy Ade Irfandi'
+export const DEVELOPER = process.env.NEXT_PUBLIC_DEVELOPER_NAME || 'Firdhan'
 
 export const productHref = (p: {slug: string; category: {slug: string}}) => `/products/${p.category.slug}/${p.slug}/`
 export const projectHref = (slug: string) => `/projects/${slug}/`

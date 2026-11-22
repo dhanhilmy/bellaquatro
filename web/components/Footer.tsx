@@ -2,7 +2,7 @@ import Link from 'next/link'
 import Logo from './Logo'
 import {InstagramIcon, MailIcon, PhoneIcon} from './Icons'
 import {waLink} from '@/lib/whatsapp'
-import {AUTHOR} from '@/lib/site'
+import {DESIGNER, DEVELOPER} from '@/lib/site'
 import type {Settings} from '@/lib/types'
 
 const COLS = [
@@ -72,7 +72,7 @@ export default function Footer({settings: s}: {settings: Settings}) {
               © {s.copyright || s.siteName} {new Date().getFullYear()}
             </p>
             <p className="max-w-md text-sm text-white/60">
-              {s.footerNote} Design &amp; development by {AUTHOR}.
+              {s.footerNote} Designed by {DESIGNER} · Developed by {DEVELOPER}.
             </p>
           </div>
           <div className="flex items-center gap-[84px]">
