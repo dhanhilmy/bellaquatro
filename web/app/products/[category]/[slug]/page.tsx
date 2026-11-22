@@ -55,7 +55,7 @@ export default async function ProductPage({params}: {params: Params}) {
     <CatalogLayout kind="products" groups={productGroups(categories)}>
       <article className="min-w-0 flex-1">
         <header className="flex items-center gap-7 max-md:gap-4">
-          <h1 className="title-gold shrink-0 max-xl:shrink">{title}</h1>
+          <h1 className="title-gold">{title}</h1>
           <div className="bar-fade h-[79px] flex-1 rounded-[3px] max-xl:min-w-12 max-md:h-12" />
         </header>
         <nav className="mt-3 text-sm text-muted" aria-label="Breadcrumb">

@@ -36,7 +36,7 @@ function Stat({label, value, unit}: {label: string; value?: number; unit: string
         <span className="h-px flex-1 bg-gold" />
       </div>
       <p className="mt-1 flex items-baseline justify-center gap-3">
-        <span className="text-[46px] leading-none font-bold">{value.toLocaleString('en-US')}</span>
+        <span className="text-[46px] leading-none font-bold max-md:text-[38px]">{value.toLocaleString('en-US')}</span>
         <span className="text-sm font-bold">{unit}</span>
       </p>
     </div>
@@ -49,7 +49,7 @@ export default async function ProjectPage({params}: {params: Params}) {
   if (!project) notFound()
 
   const panel = (
-    <div className="flex flex-col bg-olive pt-[35px] pl-[61px] text-white">
+    <div className="flex flex-col bg-olive pt-[35px] pl-[61px] text-white max-xl:pr-6 max-xl:pl-8 max-md:px-6 max-md:pb-8">
       <StatusBadge status={project.status} />
       <p className="mt-10 flex items-center gap-3 text-sm font-bold">
         <CalendarIcon /> {formatDate(project.date)}
@@ -69,14 +69,14 @@ export default async function ProjectPage({params}: {params: Params}) {
     <>
       <CatalogLayout kind="projects" groups={projectGroups(locations)}>
         <article className="min-w-0 flex-1">
-          <header className="flex items-center gap-12">
-            <h1 className="title-gold shrink-0">{project.name}</h1>
-            <div className="bar-fade h-[79px] min-w-[120px] flex-1 rounded-[3px]" />
+          <header className="flex items-center gap-12 max-md:gap-4">
+            <h1 className="title-gold">{project.name}</h1>
+            <div className="bar-fade h-[79px] min-w-[120px] flex-1 rounded-[3px] max-xl:min-w-12 max-md:h-12" />
           </header>
-          <div className="mt-9">
+          <div className="mt-9 max-md:mt-6">
             <ProjectGallery images={project.gallery} panel={panel} types={project.projectTypes} />
           </div>
-          <RichText value={project.description} className="mt-12 max-w-[960px] text-lg leading-[1.75] text-ink/90" />
+          <RichText value={project.description} className="mt-12 max-w-[960px] text-lg leading-[1.75] text-ink/90 max-xl:mt-10 max-md:text-base" />
           <UsingStrip title="What We’re Using" products={project.productsUsed} />
         </article>
       </CatalogLayout>
