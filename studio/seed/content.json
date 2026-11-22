@@ -2931,7 +2931,7 @@
           "order": 32
         }
       ],
-      "showOnHome": true,
+      "showOnHome": false,
       "description": [
         {
           "_type": "block",
@@ -3352,7 +3352,7 @@
           "order": 20
         }
       ],
-      "showOnHome": false,
+      "showOnHome": true,
       "description": [
         {
           "_type": "block",

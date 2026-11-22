@@ -285,7 +285,7 @@ export const projects = [
     workingHours: 410,
     gallery: [IMG.restaurant, IMG.restaurantTop, IMG.dining],
     productsUsed: ['natura-rock-b', 'hpl-bendable-b', 'easy-roster-c'],
-    showOnHome: true,
+    showOnHome: false,
   },
   {
     slug: 'sudirman-creative-office',
@@ -341,7 +341,7 @@ export const projects = [
     workingHours: 520,
     gallery: [IMG.villaExterior, IMG.livingBright, IMG.livingWarm],
     productsUsed: ['flexo-rock-c', 'polyrock-c', 'hpl-bendable-a'],
-    showOnHome: false,
+    showOnHome: true,
   },
 ].map((p, i) => ({
   ...p,
