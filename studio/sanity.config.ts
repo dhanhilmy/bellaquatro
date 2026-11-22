@@ -5,6 +5,7 @@ import {schemaTypes, singletonTypes} from './schemaTypes'
 import {structure} from './structure'
 import {theme} from './theme'
 import {StudioIcon} from './components/StudioIcon'
+import {dashboardTool} from './tools/dashboard'
 
 export default defineConfig({
   name: 'default',
@@ -14,6 +15,8 @@ export default defineConfig({
   projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'w6gdd0ds',
   dataset: process.env.SANITY_STUDIO_DATASET || 'production',
   plugins: [structureTool({structure}), visionTool()],
+  // Dashboard comes first, so it is the page the Studio opens on
+  tools: (prev) => [dashboardTool, ...prev],
   schema: {
     types: schemaTypes,
     // Singletons cannot be created from the "new document" menu
