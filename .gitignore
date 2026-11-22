@@ -7,3 +7,9 @@ design/
 # Sanity
 studio/dist/
 studio/.sanity/
+
+# Claude Code instructions (local only)
+CLAUDE.md
+
+# Claude Code local settings and hooks
+.claude/
