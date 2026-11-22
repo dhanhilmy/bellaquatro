@@ -1,0 +1,3551 @@
+{
+  "settings": {
+    "siteName": "Bellaquatro",
+    "tagline": "your personal oasis awaits",
+    "ctaTitle": "Ready to start a new project with Bellaquatro?",
+    "ctaButton": "Start Create Now",
+    "copyright": "Bellaquatro Concept",
+    "whatsappNumber": "6287875284375",
+    "whatsappTemplate": "Hello Bellaquatro, I would like to order:\n\nProduct: {product}\nType: {type}\nOption: {option}\n\n{url}",
+    "whatsappGeneral": "Hello Bellaquatro, I would like to ask about your products.",
+    "address": "Jl. Contoh Raya No. 12\nKebayoran Baru, Jakarta Selatan\nJakarta, Indonesia 12345",
+    "openingHours": [
+      {
+        "days": "Monday – Friday",
+        "time": "9AM – 5PM"
+      },
+      {
+        "days": "Saturday",
+        "time": "9AM – 3PM"
+      }
+    ],
+    "email": "hello@example.com",
+    "instagram": "bellaquatro.concept",
+    "mapsUrl": "https://maps.google.com/?q=Kebayoran+Baru+Jakarta",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Kebayoran%20Baru%20Jakarta&z=15&output=embed",
+    "footerNote": "Concept project — not an official company website. Sample data and stock photos.",
+    "seo": {
+      "title": "Bellaquatro — Architectural Surface Materials",
+      "description": "Concept showroom for premium architectural surface materials: Polyrock, Textured Paper, HPL Bendable and more."
+    }
+  },
+  "categories": [
+    {
+      "slug": "polyrock",
+      "name": "Polyrock",
+      "description": "Lightweight polyurethane panels with the depth and texture of natural stone.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+        "alt": "Grey stone-textured wall panel"
+      },
+      "order": 0
+    },
+    {
+      "slug": "textured-paper",
+      "name": "Textured Paper",
+      "description": "Wall coverings with tactile fibres, from fine linen weaves to raw handmade paper.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+        "alt": "Linen-textured wall covering"
+      },
+      "order": 1
+    },
+    {
+      "slug": "hpl-bendable",
+      "name": "HPL Bendable",
+      "description": "Flexible high-pressure laminate for curved walls, columns and furniture.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+        "alt": "White curved laminate surface"
+      },
+      "order": 2
+    },
+    {
+      "slug": "easy-roster",
+      "name": "Easy Roster",
+      "description": "Slatted and fluted panels with a click-in system for fast installation.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+        "alt": "Dark slatted wall panel behind a sofa"
+      },
+      "order": 3
+    },
+    {
+      "slug": "glazier-box",
+      "name": "Glazier Box",
+      "description": "Glazed surface tiles and panels for wet areas and feature walls.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "alt": "White glazed tiles in a kitchen"
+      },
+      "order": 4
+    },
+    {
+      "slug": "natura-rock",
+      "name": "Natura Rock",
+      "description": "Brick and split-stone looks cast from natural moulds.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1495578942200-c5f5d2137def",
+        "alt": "Red brick wall texture"
+      },
+      "order": 5
+    },
+    {
+      "slug": "flexo-rock",
+      "name": "Flexo Rock",
+      "description": "Thin flexible stone veneer that wraps around corners and curves.",
+      "coverImage": {
+        "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+        "alt": "White textured plaster surface"
+      },
+      "order": 6
+    }
+  ],
+  "products": [
+    {
+      "slug": "polyrock-a",
+      "name": "Polyrock",
+      "typeLabel": "A",
+      "category": {
+        "slug": "polyrock",
+        "name": "Polyrock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000000",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000001",
+              "text": "Polyrock Type A in Ash Grey. Lightweight polyurethane panels with the depth and texture of natural stone.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000002",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000003",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+          "alt": "Polyrock Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+          "alt": "Polyrock Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+          "alt": "Polyrock Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Polyurethane (PU)",
+        "installation": "Adhesive or screw mount",
+        "finishing": "Matte",
+        "color": "Ash Grey",
+        "weight": "3.2 kg/m²",
+        "type": "Type A",
+        "thickness": "20 mm"
+      },
+      "isNew": true,
+      "isDesignersPick": false,
+      "order": 0,
+      "relatedProducts": [
+        {
+          "slug": "polyrock-b",
+          "name": "Polyrock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Polyrock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 1
+        },
+        {
+          "slug": "polyrock-c",
+          "name": "Polyrock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Polyrock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 2
+        }
+      ],
+      "projects": [
+        {
+          "slug": "azure-cliff-resort",
+          "name": "Azure Cliff Resort",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+            "alt": "Azure Cliff Resort — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "polyrock-b",
+      "name": "Polyrock",
+      "typeLabel": "B",
+      "category": {
+        "slug": "polyrock",
+        "name": "Polyrock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000004",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000005",
+              "text": "Polyrock Type B in Graphite. Lightweight polyurethane panels with the depth and texture of natural stone.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000006",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000007",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+          "alt": "Polyrock Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+          "alt": "Polyrock Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+          "alt": "Polyrock Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Polyurethane (PU)",
+        "installation": "Adhesive or screw mount",
+        "finishing": "Matte",
+        "color": "Graphite",
+        "weight": "3.4 kg/m²",
+        "type": "Type B",
+        "thickness": "25 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 1,
+      "relatedProducts": [
+        {
+          "slug": "polyrock-a",
+          "name": "Polyrock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+            "alt": "Polyrock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 0
+        },
+        {
+          "slug": "polyrock-c",
+          "name": "Polyrock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Polyrock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 2
+        }
+      ],
+      "projects": [
+        {
+          "slug": "menteng-grand-hotel",
+          "name": "Menteng Grand Hotel",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+            "alt": "Menteng Grand Hotel — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "polyrock-c",
+      "name": "Polyrock",
+      "typeLabel": "C",
+      "category": {
+        "slug": "polyrock",
+        "name": "Polyrock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000008",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000009",
+              "text": "Polyrock Type C in Chalk White. Lightweight polyurethane panels with the depth and texture of natural stone.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000b",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+          "alt": "Polyrock Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+          "alt": "Polyrock Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+          "alt": "Polyrock Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Polyurethane (PU)",
+        "installation": "Adhesive or screw mount",
+        "finishing": "Matte",
+        "color": "Chalk White",
+        "weight": "3.0 kg/m²",
+        "type": "Type C",
+        "thickness": "18 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 2,
+      "relatedProducts": [
+        {
+          "slug": "polyrock-a",
+          "name": "Polyrock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+            "alt": "Polyrock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 0
+        },
+        {
+          "slug": "polyrock-b",
+          "name": "Polyrock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Polyrock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 1
+        }
+      ],
+      "projects": [
+        {
+          "slug": "sudirman-creative-office",
+          "name": "Sudirman Creative Office",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+            "alt": "Sudirman Creative Office — photo 1"
+          }
+        },
+        {
+          "slug": "sentosa-residence",
+          "name": "Sentosa Residence",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+            "alt": "Sentosa Residence — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "textured-paper-a",
+      "name": "Textured Paper",
+      "typeLabel": "A",
+      "category": {
+        "slug": "textured-paper",
+        "name": "Textured Paper"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000d",
+              "text": "Textured Paper Type A in Natural Linen. Wall coverings with tactile fibres, from fine linen weaves to raw handmade paper.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000f",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+          "alt": "Textured Paper Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+          "alt": "Textured Paper Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "alt": "Textured Paper Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Non-woven fibre paper",
+        "installation": "Wallpaper paste",
+        "finishing": "Natural",
+        "color": "Natural Linen",
+        "weight": "220 g/m²",
+        "type": "Type A",
+        "thickness": "0.6 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 10,
+      "relatedProducts": [
+        {
+          "slug": "textured-paper-b",
+          "name": "Textured Paper",
+          "typeLabel": "B",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c",
+            "alt": "Textured Paper Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 11
+        },
+        {
+          "slug": "textured-paper-c",
+          "name": "Textured Paper",
+          "typeLabel": "C",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1615800098779-1be32e60cca3",
+            "alt": "Textured Paper Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 12
+        }
+      ],
+      "projects": [
+        {
+          "slug": "azure-cliff-resort",
+          "name": "Azure Cliff Resort",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+            "alt": "Azure Cliff Resort — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "textured-paper-b",
+      "name": "Textured Paper",
+      "typeLabel": "B",
+      "category": {
+        "slug": "textured-paper",
+        "name": "Textured Paper"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000h",
+              "text": "Textured Paper Type B in Rice White. Wall coverings with tactile fibres, from fine linen weaves to raw handmade paper.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000i",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000j",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c",
+          "alt": "Textured Paper Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+          "alt": "Textured Paper Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615800098779-1be32e60cca3",
+          "alt": "Textured Paper Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Non-woven fibre paper",
+        "installation": "Wallpaper paste",
+        "finishing": "Natural",
+        "color": "Rice White",
+        "weight": "200 g/m²",
+        "type": "Type B",
+        "thickness": "0.5 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 11,
+      "relatedProducts": [
+        {
+          "slug": "textured-paper-a",
+          "name": "Textured Paper",
+          "typeLabel": "A",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+            "alt": "Textured Paper Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 10
+        },
+        {
+          "slug": "textured-paper-c",
+          "name": "Textured Paper",
+          "typeLabel": "C",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1615800098779-1be32e60cca3",
+            "alt": "Textured Paper Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 12
+        }
+      ],
+      "projects": [
+        {
+          "slug": "menteng-grand-hotel",
+          "name": "Menteng Grand Hotel",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+            "alt": "Menteng Grand Hotel — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "textured-paper-c",
+      "name": "Textured Paper",
+      "typeLabel": "C",
+      "category": {
+        "slug": "textured-paper",
+        "name": "Textured Paper"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000l",
+              "text": "Textured Paper Type C in Washi Ivory. Wall coverings with tactile fibres, from fine linen weaves to raw handmade paper.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000n",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1615800098779-1be32e60cca3",
+          "alt": "Textured Paper Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+          "alt": "Textured Paper Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+          "alt": "Textured Paper Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Non-woven fibre paper",
+        "installation": "Wallpaper paste",
+        "finishing": "Natural",
+        "color": "Washi Ivory",
+        "weight": "180 g/m²",
+        "type": "Type C",
+        "thickness": "0.4 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 12,
+      "relatedProducts": [
+        {
+          "slug": "textured-paper-a",
+          "name": "Textured Paper",
+          "typeLabel": "A",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+            "alt": "Textured Paper Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 10
+        },
+        {
+          "slug": "textured-paper-b",
+          "name": "Textured Paper",
+          "typeLabel": "B",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c",
+            "alt": "Textured Paper Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 11
+        }
+      ],
+      "projects": [
+        {
+          "slug": "marina-bay-suites",
+          "name": "Marina Bay Suites",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+            "alt": "Marina Bay Suites — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hpl-bendable-a",
+      "name": "HPL Bendable",
+      "typeLabel": "A",
+      "category": {
+        "slug": "hpl-bendable",
+        "name": "HPL Bendable"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000o",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000p",
+              "text": "HPL Bendable Type A in Polar White. Flexible high-pressure laminate for curved walls, columns and furniture.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000r",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+          "alt": "HPL Bendable Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+          "alt": "HPL Bendable Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+          "alt": "HPL Bendable Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "High-pressure laminate",
+        "installation": "Contact adhesive",
+        "finishing": "Matte / Satin",
+        "color": "Polar White",
+        "weight": "1.4 kg/m²",
+        "type": "Type A",
+        "thickness": "0.7 mm"
+      },
+      "isNew": true,
+      "isDesignersPick": false,
+      "order": 20,
+      "relatedProducts": [
+        {
+          "slug": "hpl-bendable-b",
+          "name": "HPL Bendable",
+          "typeLabel": "B",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+            "alt": "HPL Bendable Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 21
+        },
+        {
+          "slug": "hpl-bendable-c",
+          "name": "HPL Bendable",
+          "typeLabel": "C",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+            "alt": "HPL Bendable Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 22
+        }
+      ],
+      "projects": [
+        {
+          "slug": "marina-bay-suites",
+          "name": "Marina Bay Suites",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+            "alt": "Marina Bay Suites — photo 1"
+          }
+        },
+        {
+          "slug": "sentosa-residence",
+          "name": "Sentosa Residence",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+            "alt": "Sentosa Residence — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hpl-bendable-b",
+      "name": "HPL Bendable",
+      "typeLabel": "B",
+      "category": {
+        "slug": "hpl-bendable",
+        "name": "HPL Bendable"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000s",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000t",
+              "text": "HPL Bendable Type B in Walnut. Flexible high-pressure laminate for curved walls, columns and furniture.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000v",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+          "alt": "HPL Bendable Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+          "alt": "HPL Bendable Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+          "alt": "HPL Bendable Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "High-pressure laminate",
+        "installation": "Contact adhesive",
+        "finishing": "Matte / Satin",
+        "color": "Walnut",
+        "weight": "1.4 kg/m²",
+        "type": "Type B",
+        "thickness": "0.7 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 21,
+      "relatedProducts": [
+        {
+          "slug": "hpl-bendable-a",
+          "name": "HPL Bendable",
+          "typeLabel": "A",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+            "alt": "HPL Bendable Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 20
+        },
+        {
+          "slug": "hpl-bendable-c",
+          "name": "HPL Bendable",
+          "typeLabel": "C",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+            "alt": "HPL Bendable Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 22
+        }
+      ],
+      "projects": [
+        {
+          "slug": "senopati-bistro",
+          "name": "Senopati Bistro",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+            "alt": "Senopati Bistro — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hpl-bendable-c",
+      "name": "HPL Bendable",
+      "typeLabel": "C",
+      "category": {
+        "slug": "hpl-bendable",
+        "name": "HPL Bendable"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00000w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000x",
+              "text": "HPL Bendable Type C in Teak Natural. Flexible high-pressure laminate for curved walls, columns and furniture.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00000y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00000z",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+          "alt": "HPL Bendable Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+          "alt": "HPL Bendable Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+          "alt": "HPL Bendable Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "High-pressure laminate",
+        "installation": "Contact adhesive",
+        "finishing": "Matte / Satin",
+        "color": "Teak Natural",
+        "weight": "1.5 kg/m²",
+        "type": "Type C",
+        "thickness": "0.8 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 22,
+      "relatedProducts": [
+        {
+          "slug": "hpl-bendable-a",
+          "name": "HPL Bendable",
+          "typeLabel": "A",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+            "alt": "HPL Bendable Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 20
+        },
+        {
+          "slug": "hpl-bendable-b",
+          "name": "HPL Bendable",
+          "typeLabel": "B",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+            "alt": "HPL Bendable Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 21
+        }
+      ],
+      "projects": [
+        {
+          "slug": "uluwatu-private-villa",
+          "name": "Uluwatu Private Villa",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+            "alt": "Uluwatu Private Villa — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "easy-roster-a",
+      "name": "Easy Roster",
+      "typeLabel": "A",
+      "category": {
+        "slug": "easy-roster",
+        "name": "Easy Roster"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000010",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000011",
+              "text": "Easy Roster Type A in Espresso. Slatted and fluted panels with a click-in system for fast installation.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000012",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000013",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+          "alt": "Easy Roster Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+          "alt": "Easy Roster Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+          "alt": "Easy Roster Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "WPC (wood-plastic composite)",
+        "installation": "Click-in rail",
+        "finishing": "Woodgrain",
+        "color": "Espresso",
+        "weight": "2.8 kg/m",
+        "type": "Type A",
+        "thickness": "12 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 30,
+      "relatedProducts": [
+        {
+          "slug": "easy-roster-b",
+          "name": "Easy Roster",
+          "typeLabel": "B",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb",
+            "alt": "Easy Roster Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 31
+        },
+        {
+          "slug": "easy-roster-c",
+          "name": "Easy Roster",
+          "typeLabel": "C",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+            "alt": "Easy Roster Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 32
+        }
+      ],
+      "projects": [
+        {
+          "slug": "canggu-dining-house",
+          "name": "Canggu Dining House",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+            "alt": "Canggu Dining House — photo 1"
+          }
+        },
+        {
+          "slug": "tiong-bahru-kitchen",
+          "name": "Tiong Bahru Kitchen",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+            "alt": "Tiong Bahru Kitchen — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "easy-roster-b",
+      "name": "Easy Roster",
+      "typeLabel": "B",
+      "category": {
+        "slug": "easy-roster",
+        "name": "Easy Roster"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000014",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000015",
+              "text": "Easy Roster Type B in Oak. Slatted and fluted panels with a click-in system for fast installation.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000016",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000017",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb",
+          "alt": "Easy Roster Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+          "alt": "Easy Roster Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+          "alt": "Easy Roster Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "WPC (wood-plastic composite)",
+        "installation": "Click-in rail",
+        "finishing": "Woodgrain",
+        "color": "Oak",
+        "weight": "2.6 kg/m",
+        "type": "Type B",
+        "thickness": "12 mm"
+      },
+      "isNew": true,
+      "isDesignersPick": false,
+      "order": 31,
+      "relatedProducts": [
+        {
+          "slug": "easy-roster-a",
+          "name": "Easy Roster",
+          "typeLabel": "A",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+            "alt": "Easy Roster Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 30
+        },
+        {
+          "slug": "easy-roster-c",
+          "name": "Easy Roster",
+          "typeLabel": "C",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+            "alt": "Easy Roster Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 32
+        }
+      ],
+      "projects": [
+        {
+          "slug": "azure-cliff-resort",
+          "name": "Azure Cliff Resort",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+            "alt": "Azure Cliff Resort — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "easy-roster-c",
+      "name": "Easy Roster",
+      "typeLabel": "C",
+      "category": {
+        "slug": "easy-roster",
+        "name": "Easy Roster"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000018",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000019",
+              "text": "Easy Roster Type C in Graphite. Slatted and fluted panels with a click-in system for fast installation.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001b",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+          "alt": "Easy Roster Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+          "alt": "Easy Roster Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+          "alt": "Easy Roster Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "WPC (wood-plastic composite)",
+        "installation": "Click-in rail",
+        "finishing": "Woodgrain",
+        "color": "Graphite",
+        "weight": "2.8 kg/m",
+        "type": "Type C",
+        "thickness": "15 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 32,
+      "relatedProducts": [
+        {
+          "slug": "easy-roster-a",
+          "name": "Easy Roster",
+          "typeLabel": "A",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+            "alt": "Easy Roster Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 30
+        },
+        {
+          "slug": "easy-roster-b",
+          "name": "Easy Roster",
+          "typeLabel": "B",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb",
+            "alt": "Easy Roster Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 31
+        }
+      ],
+      "projects": [
+        {
+          "slug": "senopati-bistro",
+          "name": "Senopati Bistro",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+            "alt": "Senopati Bistro — photo 1"
+          }
+        },
+        {
+          "slug": "sudirman-creative-office",
+          "name": "Sudirman Creative Office",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+            "alt": "Sudirman Creative Office — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "glazier-box-a",
+      "name": "Glazier Box",
+      "typeLabel": "A",
+      "category": {
+        "slug": "glazier-box",
+        "name": "Glazier Box"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001d",
+              "text": "Glazier Box Type A in Glacier White. Glazed surface tiles and panels for wet areas and feature walls.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001f",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+          "alt": "Glazier Box Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+          "alt": "Glazier Box Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+          "alt": "Glazier Box Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Glazed ceramic",
+        "installation": "Tile adhesive",
+        "finishing": "Gloss",
+        "color": "Glacier White",
+        "weight": "14 kg/m²",
+        "type": "Type A",
+        "thickness": "8 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 40,
+      "relatedProducts": [
+        {
+          "slug": "glazier-box-b",
+          "name": "Glazier Box",
+          "typeLabel": "B",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+            "alt": "Glazier Box Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 41
+        },
+        {
+          "slug": "glazier-box-c",
+          "name": "Glazier Box",
+          "typeLabel": "C",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+            "alt": "Glazier Box Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 42
+        }
+      ],
+      "projects": [
+        {
+          "slug": "menteng-grand-hotel",
+          "name": "Menteng Grand Hotel",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+            "alt": "Menteng Grand Hotel — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "glazier-box-b",
+      "name": "Glazier Box",
+      "typeLabel": "B",
+      "category": {
+        "slug": "glazier-box",
+        "name": "Glazier Box"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001h",
+              "text": "Glazier Box Type B in Calacatta. Glazed surface tiles and panels for wet areas and feature walls.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001i",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001j",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+          "alt": "Glazier Box Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+          "alt": "Glazier Box Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+          "alt": "Glazier Box Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Glazed ceramic",
+        "installation": "Tile adhesive",
+        "finishing": "Gloss",
+        "color": "Calacatta",
+        "weight": "16 kg/m²",
+        "type": "Type B",
+        "thickness": "9 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 41,
+      "relatedProducts": [
+        {
+          "slug": "glazier-box-a",
+          "name": "Glazier Box",
+          "typeLabel": "A",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+            "alt": "Glazier Box Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 40
+        },
+        {
+          "slug": "glazier-box-c",
+          "name": "Glazier Box",
+          "typeLabel": "C",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+            "alt": "Glazier Box Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 42
+        }
+      ],
+      "projects": [
+        {
+          "slug": "uluwatu-private-villa",
+          "name": "Uluwatu Private Villa",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+            "alt": "Uluwatu Private Villa — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "glazier-box-c",
+      "name": "Glazier Box",
+      "typeLabel": "C",
+      "category": {
+        "slug": "glazier-box",
+        "name": "Glazier Box"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001l",
+              "text": "Glazier Box Type C in Soft Grey. Glazed surface tiles and panels for wet areas and feature walls.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001n",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+          "alt": "Glazier Box Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+          "alt": "Glazier Box Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+          "alt": "Glazier Box Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Glazed ceramic",
+        "installation": "Tile adhesive",
+        "finishing": "Gloss",
+        "color": "Soft Grey",
+        "weight": "14 kg/m²",
+        "type": "Type C",
+        "thickness": "8 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 42,
+      "relatedProducts": [
+        {
+          "slug": "glazier-box-a",
+          "name": "Glazier Box",
+          "typeLabel": "A",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+            "alt": "Glazier Box Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 40
+        },
+        {
+          "slug": "glazier-box-b",
+          "name": "Glazier Box",
+          "typeLabel": "B",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+            "alt": "Glazier Box Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 41
+        }
+      ],
+      "projects": [
+        {
+          "slug": "marina-bay-suites",
+          "name": "Marina Bay Suites",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+            "alt": "Marina Bay Suites — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "natura-rock-a",
+      "name": "Natura Rock",
+      "typeLabel": "A",
+      "category": {
+        "slug": "natura-rock",
+        "name": "Natura Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001o",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001p",
+              "text": "Natura Rock Type A in Terracotta. Brick and split-stone looks cast from natural moulds.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001r",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1495578942200-c5f5d2137def",
+          "alt": "Natura Rock Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+          "alt": "Natura Rock Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+          "alt": "Natura Rock Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Cast stone composite",
+        "installation": "Mortar adhesive",
+        "finishing": "Raw",
+        "color": "Terracotta",
+        "weight": "22 kg/m²",
+        "type": "Type A",
+        "thickness": "20 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": true,
+      "order": 50,
+      "relatedProducts": [
+        {
+          "slug": "natura-rock-b",
+          "name": "Natura Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031",
+            "alt": "Natura Rock Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 51
+        },
+        {
+          "slug": "natura-rock-c",
+          "name": "Natura Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+            "alt": "Natura Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 52
+        }
+      ],
+      "projects": [
+        {
+          "slug": "canggu-dining-house",
+          "name": "Canggu Dining House",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+            "alt": "Canggu Dining House — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "natura-rock-b",
+      "name": "Natura Rock",
+      "typeLabel": "B",
+      "category": {
+        "slug": "natura-rock",
+        "name": "Natura Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001s",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001t",
+              "text": "Natura Rock Type B in Basalt Black. Brick and split-stone looks cast from natural moulds.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001v",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031",
+          "alt": "Natura Rock Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+          "alt": "Natura Rock Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+          "alt": "Natura Rock Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Cast stone composite",
+        "installation": "Mortar adhesive",
+        "finishing": "Raw",
+        "color": "Basalt Black",
+        "weight": "24 kg/m²",
+        "type": "Type B",
+        "thickness": "25 mm"
+      },
+      "isNew": true,
+      "isDesignersPick": false,
+      "order": 51,
+      "relatedProducts": [
+        {
+          "slug": "natura-rock-a",
+          "name": "Natura Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1495578942200-c5f5d2137def",
+            "alt": "Natura Rock Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 50
+        },
+        {
+          "slug": "natura-rock-c",
+          "name": "Natura Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+            "alt": "Natura Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 52
+        }
+      ],
+      "projects": [
+        {
+          "slug": "senopati-bistro",
+          "name": "Senopati Bistro",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+            "alt": "Senopati Bistro — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "natura-rock-c",
+      "name": "Natura Rock",
+      "typeLabel": "C",
+      "category": {
+        "slug": "natura-rock",
+        "name": "Natura Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00001w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001x",
+              "text": "Natura Rock Type C in Slate Grey. Brick and split-stone looks cast from natural moulds.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00001y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00001z",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+          "alt": "Natura Rock Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+          "alt": "Natura Rock Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+          "alt": "Natura Rock Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Cast stone composite",
+        "installation": "Mortar adhesive",
+        "finishing": "Raw",
+        "color": "Slate Grey",
+        "weight": "23 kg/m²",
+        "type": "Type C",
+        "thickness": "22 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 52,
+      "relatedProducts": [
+        {
+          "slug": "natura-rock-a",
+          "name": "Natura Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1495578942200-c5f5d2137def",
+            "alt": "Natura Rock Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 50
+        },
+        {
+          "slug": "natura-rock-b",
+          "name": "Natura Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031",
+            "alt": "Natura Rock Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 51
+        }
+      ],
+      "projects": [
+        {
+          "slug": "sudirman-creative-office",
+          "name": "Sudirman Creative Office",
+          "location": "Jakarta",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+            "alt": "Sudirman Creative Office — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "flexo-rock-a",
+      "name": "Flexo Rock",
+      "typeLabel": "A",
+      "category": {
+        "slug": "flexo-rock",
+        "name": "Flexo Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000020",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000021",
+              "text": "Flexo Rock Type A in Sandstone. Thin flexible stone veneer that wraps around corners and curves.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000022",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000023",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+          "alt": "Flexo Rock Type A — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+          "alt": "Flexo Rock Type A — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+          "alt": "Flexo Rock Type A — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Stone veneer on fibreglass",
+        "installation": "Flexible adhesive",
+        "finishing": "Natural stone",
+        "color": "Sandstone",
+        "weight": "1.8 kg/m²",
+        "type": "Type A",
+        "thickness": "2 mm"
+      },
+      "isNew": true,
+      "isDesignersPick": false,
+      "order": 60,
+      "relatedProducts": [
+        {
+          "slug": "flexo-rock-b",
+          "name": "Flexo Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Flexo Rock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 61
+        },
+        {
+          "slug": "flexo-rock-c",
+          "name": "Flexo Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Flexo Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 62
+        }
+      ],
+      "projects": [
+        {
+          "slug": "uluwatu-private-villa",
+          "name": "Uluwatu Private Villa",
+          "location": "Bali",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+            "alt": "Uluwatu Private Villa — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "flexo-rock-b",
+      "name": "Flexo Rock",
+      "typeLabel": "B",
+      "category": {
+        "slug": "flexo-rock",
+        "name": "Flexo Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000024",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000025",
+              "text": "Flexo Rock Type B in Silver Slate. Thin flexible stone veneer that wraps around corners and curves.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000026",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000027",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+          "alt": "Flexo Rock Type B — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+          "alt": "Flexo Rock Type B — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+          "alt": "Flexo Rock Type B — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Stone veneer on fibreglass",
+        "installation": "Flexible adhesive",
+        "finishing": "Natural stone",
+        "color": "Silver Slate",
+        "weight": "2.0 kg/m²",
+        "type": "Type B",
+        "thickness": "2 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": false,
+      "order": 61,
+      "relatedProducts": [
+        {
+          "slug": "flexo-rock-a",
+          "name": "Flexo Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+            "alt": "Flexo Rock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 60
+        },
+        {
+          "slug": "flexo-rock-c",
+          "name": "Flexo Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Flexo Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 62
+        }
+      ],
+      "projects": [
+        {
+          "slug": "tiong-bahru-kitchen",
+          "name": "Tiong Bahru Kitchen",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+            "alt": "Tiong Bahru Kitchen — photo 1"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "flexo-rock-c",
+      "name": "Flexo Rock",
+      "typeLabel": "C",
+      "category": {
+        "slug": "flexo-rock",
+        "name": "Flexo Rock"
+      },
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000028",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000029",
+              "text": "Flexo Rock Type C in Cloud White. Thin flexible stone veneer that wraps around corners and curves.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002b",
+              "text": "Suitable for hotel lobbies, restaurants, villas and residential feature walls. Samples are available at our showroom.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+          "alt": "Flexo Rock Type C — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+          "alt": "Flexo Rock Type C — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+          "alt": "Flexo Rock Type C — photo 3"
+        }
+      ],
+      "specs": {
+        "materials": "Stone veneer on fibreglass",
+        "installation": "Flexible adhesive",
+        "finishing": "Natural stone",
+        "color": "Cloud White",
+        "weight": "1.8 kg/m²",
+        "type": "Type C",
+        "thickness": "2 mm"
+      },
+      "isNew": false,
+      "isDesignersPick": true,
+      "order": 62,
+      "relatedProducts": [
+        {
+          "slug": "flexo-rock-a",
+          "name": "Flexo Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+            "alt": "Flexo Rock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 60
+        },
+        {
+          "slug": "flexo-rock-b",
+          "name": "Flexo Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Flexo Rock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 61
+        }
+      ],
+      "projects": [
+        {
+          "slug": "sentosa-residence",
+          "name": "Sentosa Residence",
+          "location": "Singapore",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+            "alt": "Sentosa Residence — photo 1"
+          }
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "slug": "bali",
+      "name": "Bali",
+      "order": 0
+    },
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "order": 1
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "order": 2
+    }
+  ],
+  "projects": [
+    {
+      "slug": "azure-cliff-resort",
+      "name": "Azure Cliff Resort",
+      "location": {
+        "slug": "bali",
+        "name": "Bali"
+      },
+      "date": "2025-08-14",
+      "status": "finished",
+      "projectTypes": [
+        "Hospitality",
+        "Dining"
+      ],
+      "workingArea": 1250,
+      "areasCovered": 7,
+      "workingHours": 1440,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+          "alt": "Azure Cliff Resort — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "alt": "Azure Cliff Resort — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7",
+          "alt": "Azure Cliff Resort — photo 3"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+          "alt": "Azure Cliff Resort — photo 4"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "polyrock-a",
+          "name": "Polyrock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1536566482680-fca31930a0bd",
+            "alt": "Polyrock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 0
+        },
+        {
+          "slug": "textured-paper-a",
+          "name": "Textured Paper",
+          "typeLabel": "A",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+            "alt": "Textured Paper Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 10
+        },
+        {
+          "slug": "easy-roster-b",
+          "name": "Easy Roster",
+          "typeLabel": "B",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb",
+            "alt": "Easy Roster Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 31
+        }
+      ],
+      "showOnHome": true,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002d",
+              "text": "Azure Cliff Resort is a hospitality and dining project in Bali. Our team supplied and installed surface materials across 1250 sqm and 7 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002f",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 0
+    },
+    {
+      "slug": "canggu-dining-house",
+      "name": "Canggu Dining House",
+      "location": {
+        "slug": "bali",
+        "name": "Bali"
+      },
+      "date": "2025-03-02",
+      "status": "finished",
+      "projectTypes": [
+        "Dining"
+      ],
+      "workingArea": 420,
+      "areasCovered": 3,
+      "workingHours": 520,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+          "alt": "Canggu Dining House — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+          "alt": "Canggu Dining House — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+          "alt": "Canggu Dining House — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "natura-rock-a",
+          "name": "Natura Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1495578942200-c5f5d2137def",
+            "alt": "Natura Rock Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 50
+        },
+        {
+          "slug": "easy-roster-a",
+          "name": "Easy Roster",
+          "typeLabel": "A",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+            "alt": "Easy Roster Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 30
+        }
+      ],
+      "showOnHome": true,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002h",
+              "text": "Canggu Dining House is a dining project in Bali. Our team supplied and installed surface materials across 420 sqm and 3 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002i",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002j",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 1
+    },
+    {
+      "slug": "uluwatu-private-villa",
+      "name": "Uluwatu Private Villa",
+      "location": {
+        "slug": "bali",
+        "name": "Bali"
+      },
+      "date": "2026-06-20",
+      "status": "ongoing",
+      "projectTypes": [
+        "Residential"
+      ],
+      "workingArea": 680,
+      "areasCovered": 3,
+      "workingHours": 380,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+          "alt": "Uluwatu Private Villa — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+          "alt": "Uluwatu Private Villa — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+          "alt": "Uluwatu Private Villa — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "hpl-bendable-c",
+          "name": "HPL Bendable",
+          "typeLabel": "C",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+            "alt": "HPL Bendable Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 22
+        },
+        {
+          "slug": "flexo-rock-a",
+          "name": "Flexo Rock",
+          "typeLabel": "A",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550895030-823330fc2551",
+            "alt": "Flexo Rock Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 60
+        },
+        {
+          "slug": "glazier-box-b",
+          "name": "Glazier Box",
+          "typeLabel": "B",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+            "alt": "Glazier Box Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 41
+        }
+      ],
+      "showOnHome": false,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002l",
+              "text": "Uluwatu Private Villa is a residential project in Bali. Our team supplied and installed surface materials across 680 sqm and 3 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002n",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 2
+    },
+    {
+      "slug": "menteng-grand-hotel",
+      "name": "Menteng Grand Hotel",
+      "location": {
+        "slug": "jakarta",
+        "name": "Jakarta"
+      },
+      "date": "2025-11-05",
+      "status": "finished",
+      "projectTypes": [
+        "Hospitality"
+      ],
+      "workingArea": 2100,
+      "areasCovered": 13,
+      "workingHours": 2600,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+          "alt": "Menteng Grand Hotel — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+          "alt": "Menteng Grand Hotel — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "alt": "Menteng Grand Hotel — photo 3"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+          "alt": "Menteng Grand Hotel — photo 4"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "polyrock-b",
+          "name": "Polyrock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Polyrock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 1
+        },
+        {
+          "slug": "textured-paper-b",
+          "name": "Textured Paper",
+          "typeLabel": "B",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c",
+            "alt": "Textured Paper Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 11
+        },
+        {
+          "slug": "glazier-box-a",
+          "name": "Glazier Box",
+          "typeLabel": "A",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+            "alt": "Glazier Box Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 40
+        }
+      ],
+      "showOnHome": true,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002o",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002p",
+              "text": "Menteng Grand Hotel is a hospitality project in Jakarta. Our team supplied and installed surface materials across 2100 sqm and 13 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002r",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 3
+    },
+    {
+      "slug": "senopati-bistro",
+      "name": "Senopati Bistro",
+      "location": {
+        "slug": "jakarta",
+        "name": "Jakarta"
+      },
+      "date": "2026-02-18",
+      "status": "finished",
+      "projectTypes": [
+        "Dining"
+      ],
+      "workingArea": 350,
+      "areasCovered": 3,
+      "workingHours": 410,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+          "alt": "Senopati Bistro — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8",
+          "alt": "Senopati Bistro — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+          "alt": "Senopati Bistro — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "natura-rock-b",
+          "name": "Natura Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031",
+            "alt": "Natura Rock Type B — photo 1"
+          },
+          "isNew": true,
+          "order": 51
+        },
+        {
+          "slug": "hpl-bendable-b",
+          "name": "HPL Bendable",
+          "typeLabel": "B",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+            "alt": "HPL Bendable Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 21
+        },
+        {
+          "slug": "easy-roster-c",
+          "name": "Easy Roster",
+          "typeLabel": "C",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+            "alt": "Easy Roster Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 32
+        }
+      ],
+      "showOnHome": true,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002s",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002t",
+              "text": "Senopati Bistro is a dining project in Jakarta. Our team supplied and installed surface materials across 350 sqm and 3 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002v",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 4
+    },
+    {
+      "slug": "sudirman-creative-office",
+      "name": "Sudirman Creative Office",
+      "location": {
+        "slug": "jakarta",
+        "name": "Jakarta"
+      },
+      "date": "2026-09-01",
+      "status": "ongoing",
+      "projectTypes": [
+        "Office"
+      ],
+      "workingArea": 900,
+      "areasCovered": 4,
+      "workingHours": 640,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+          "alt": "Sudirman Creative Office — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+          "alt": "Sudirman Creative Office — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+          "alt": "Sudirman Creative Office — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "easy-roster-c",
+          "name": "Easy Roster",
+          "typeLabel": "C",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+            "alt": "Easy Roster Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 32
+        },
+        {
+          "slug": "polyrock-c",
+          "name": "Polyrock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Polyrock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 2
+        },
+        {
+          "slug": "natura-rock-c",
+          "name": "Natura Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "natura-rock",
+            "name": "Natura Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1622126807280-9b5b32b28e77",
+            "alt": "Natura Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 52
+        }
+      ],
+      "showOnHome": false,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k00002w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002x",
+              "text": "Sudirman Creative Office is a office project in Jakarta. Our team supplied and installed surface materials across 900 sqm and 4 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00002y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00002z",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 5
+    },
+    {
+      "slug": "marina-bay-suites",
+      "name": "Marina Bay Suites",
+      "location": {
+        "slug": "singapore",
+        "name": "Singapore"
+      },
+      "date": "2025-06-22",
+      "status": "finished",
+      "projectTypes": [
+        "Hospitality"
+      ],
+      "workingArea": 1600,
+      "areasCovered": 10,
+      "workingHours": 1900,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+          "alt": "Marina Bay Suites — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+          "alt": "Marina Bay Suites — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "alt": "Marina Bay Suites — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "hpl-bendable-a",
+          "name": "HPL Bendable",
+          "typeLabel": "A",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+            "alt": "HPL Bendable Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 20
+        },
+        {
+          "slug": "textured-paper-c",
+          "name": "Textured Paper",
+          "typeLabel": "C",
+          "category": {
+            "slug": "textured-paper",
+            "name": "Textured Paper"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1615800098779-1be32e60cca3",
+            "alt": "Textured Paper Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 12
+        },
+        {
+          "slug": "glazier-box-c",
+          "name": "Glazier Box",
+          "typeLabel": "C",
+          "category": {
+            "slug": "glazier-box",
+            "name": "Glazier Box"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+            "alt": "Glazier Box Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 42
+        }
+      ],
+      "showOnHome": true,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000030",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000031",
+              "text": "Marina Bay Suites is a hospitality project in Singapore. Our team supplied and installed surface materials across 1600 sqm and 10 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000032",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000033",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 6
+    },
+    {
+      "slug": "tiong-bahru-kitchen",
+      "name": "Tiong Bahru Kitchen",
+      "location": {
+        "slug": "singapore",
+        "name": "Singapore"
+      },
+      "date": "2026-04-10",
+      "status": "finished",
+      "projectTypes": [
+        "Dining"
+      ],
+      "workingArea": 280,
+      "areasCovered": 3,
+      "workingHours": 300,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+          "alt": "Tiong Bahru Kitchen — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+          "alt": "Tiong Bahru Kitchen — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+          "alt": "Tiong Bahru Kitchen — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "easy-roster-a",
+          "name": "Easy Roster",
+          "typeLabel": "A",
+          "category": {
+            "slug": "easy-roster",
+            "name": "Easy Roster"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+            "alt": "Easy Roster Type A — photo 1"
+          },
+          "isNew": false,
+          "order": 30
+        },
+        {
+          "slug": "flexo-rock-b",
+          "name": "Flexo Rock",
+          "typeLabel": "B",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab",
+            "alt": "Flexo Rock Type B — photo 1"
+          },
+          "isNew": false,
+          "order": 61
+        }
+      ],
+      "showOnHome": false,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000034",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000035",
+              "text": "Tiong Bahru Kitchen is a dining project in Singapore. Our team supplied and installed surface materials across 280 sqm and 3 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k000036",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000037",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 7
+    },
+    {
+      "slug": "sentosa-residence",
+      "name": "Sentosa Residence",
+      "location": {
+        "slug": "singapore",
+        "name": "Singapore"
+      },
+      "date": "2026-10-03",
+      "status": "ongoing",
+      "projectTypes": [
+        "Residential"
+      ],
+      "workingArea": 740,
+      "areasCovered": 3,
+      "workingHours": 520,
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+          "alt": "Sentosa Residence — photo 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+          "alt": "Sentosa Residence — photo 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+          "alt": "Sentosa Residence — photo 3"
+        }
+      ],
+      "productsUsed": [
+        {
+          "slug": "flexo-rock-c",
+          "name": "Flexo Rock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "flexo-rock",
+            "name": "Flexo Rock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Flexo Rock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 62
+        },
+        {
+          "slug": "polyrock-c",
+          "name": "Polyrock",
+          "typeLabel": "C",
+          "category": {
+            "slug": "polyrock",
+            "name": "Polyrock"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1531685250784-7569952593d2",
+            "alt": "Polyrock Type C — photo 1"
+          },
+          "isNew": false,
+          "order": 2
+        },
+        {
+          "slug": "hpl-bendable-a",
+          "name": "HPL Bendable",
+          "typeLabel": "A",
+          "category": {
+            "slug": "hpl-bendable",
+            "name": "HPL Bendable"
+          },
+          "image": {
+            "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d",
+            "alt": "HPL Bendable Type A — photo 1"
+          },
+          "isNew": true,
+          "order": 20
+        }
+      ],
+      "showOnHome": false,
+      "description": [
+        {
+          "_type": "block",
+          "_key": "k000038",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000039",
+              "text": "Sentosa Residence is a residential project in Singapore. Our team supplied and installed surface materials across 740 sqm and 3 areas.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k00003a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k00003b",
+              "text": "The design brief called for warm, tactile finishes that hold up to heavy daily use. (Sample project description.)",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "order": 8
+    }
+  ],
+  "partners": [
+    {
+      "name": "Arcadia Studio",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/arcadia-studio.svg",
+        "alt": "Arcadia Studio"
+      }
+    },
+    {
+      "name": "Linea Hotels",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/linea-hotels.svg",
+        "alt": "Linea Hotels"
+      }
+    },
+    {
+      "name": "Nusa Group",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/nusa-group.svg",
+        "alt": "Nusa Group"
+      }
+    },
+    {
+      "name": "Kayu & Co",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/kayu-co.svg",
+        "alt": "Kayu & Co"
+      }
+    },
+    {
+      "name": "Meridian Build",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/meridian-build.svg",
+        "alt": "Meridian Build"
+      }
+    },
+    {
+      "name": "Solace Interiors",
+      "url": "https://example.com",
+      "logo": {
+        "url": "/partners/solace-interiors.svg",
+        "alt": "Solace Interiors"
+      }
+    }
+  ],
+  "homePage": {
+    "heroTitle": "Your Personal\nOasis Await",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "alt": "Hotel facade lit at night"
+    },
+    "heroButtonLabel": "Get Started",
+    "heroButtonLink": "/products/",
+    "projectsTitle": "Spaces We’ve Shaped",
+    "projectsText": "A curated selection of our work, crafted for spaces where exceptional design meets timeless elegance.",
+    "partnersTitle": "Our Valued Partners",
+    "whatsNewTitle": "Explore What’s New",
+    "whatsNewText": "Explore the latest materials and finishes, chosen for their distinctive textures, enduring quality, and refined appeal.",
+    "designersPickTitle": "Designer’s Pick",
+    "designersPickText": "Explore our handpicked selection of distinctive materials and refined finishes for exceptional spaces."
+  },
+  "projectsPage": {
+    "title": "Spaces We’ve Shaped",
+    "text": "A curated selection of our work, crafted for spaces where exceptional design meets timeless elegance."
+  },
+  "aboutPage": {
+    "heroTitle": "Know Us More",
+    "heroText": "Bellaquatro is a concept showroom for high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation and sustainability. We curate materials that meet the aesthetic and functional needs of residential and commercial projects, and give designers, architects and homeowners the tools to bring their vision to life.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+      "alt": "Dark textured interior wall"
+    },
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "300+",
+        "label": "Satisfied Customers"
+      },
+      {
+        "value": "120+",
+        "label": "Projects Completed"
+      }
+    ],
+    "featureImage": {
+      "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+      "alt": "Kitchen with fluted wall panels"
+    },
+    "reasonsTitle": "The Reason Clients Choose Us",
+    "reasonsText": "We combine a curated material library with our own installation team, so what you approve in the showroom is exactly what ends up on your wall.",
+    "reasons": [
+      {
+        "title": "Unmatched Product Quality",
+        "text": "Every collection is tested for humidity, UV and daily wear in tropical climates."
+      },
+      {
+        "title": "Innovative Solutions",
+        "text": "Flexible veneers and bendable laminates make curved and complex surfaces possible."
+      },
+      {
+        "title": "Sustainability",
+        "text": "Lightweight materials reduce structural load, transport emissions and waste on site."
+      },
+      {
+        "title": "Customized Design",
+        "text": "Every project has its own needs, so we help tailor colour, texture and layout."
+      }
+    ],
+    "serviceTitle": "Our Certified Product Installation Service",
+    "serviceText": "From surface preparation to the final finish, our trained installers handle every step.",
+    "services": [
+      {
+        "title": "Fully Licensed",
+        "text": "Professional and licensed installation services you can trust.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+          "alt": "Finished marble wall"
+        }
+      },
+      {
+        "title": "Product Guarantee",
+        "text": "Added assurance with product guarantees for greater confidence.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+          "alt": "Project office"
+        }
+      },
+      {
+        "title": "Stress-Free Experience",
+        "text": "From product selection to installation, we handle it all.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+          "alt": "Warm living room"
+        }
+      },
+      {
+        "title": "After-Sales Support",
+        "text": "Dedicated support whenever you need assistance.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+          "alt": "Bright studio"
+        }
+      }
+    ]
+  },
+  "contactPage": {
+    "mapTitle": "See Us Directly",
+    "title": "Connect with Us for Your Next Projects",
+    "intro": "Tell us about your space, timeline and the look you are after. Our team will recommend materials, prepare samples and estimate installation.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "alt": "Modern building facade at dusk"
+    },
+    "successMessage": "Thank you! This is a demo form on a concept site, so no message was sent."
+  }
+}
