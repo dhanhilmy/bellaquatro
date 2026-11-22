@@ -6,7 +6,7 @@ export default function UsingStrip({title, products}: {title: string; products: 
   if (!products.length) return null
   return (
     <section className="relative mt-10">
-      <div className="absolute top-[22px] right-[calc(50%-50vw)] bottom-0 left-[-16px] bg-mist" />
+      <div className="absolute top-[22px] right-[calc(50%-50vw/var(--zoom))] bottom-0 left-[-16px] bg-mist" />
       <div className="relative">
         <h2 className="inline-flex h-[45px] w-[276px] items-center justify-center rounded-t-[3px] bg-olive text-sm font-bold text-white">
           {title}

@@ -49,8 +49,8 @@ export function Lightbox({images, state}: {images: Img[]; state: ReturnType<type
       >
         <ChevronIcon dir="left" className="size-7" />
       </button>
-      <figure className="flex max-h-[86vh] max-w-[78vw] flex-col items-center max-md:max-w-full max-md:px-4" onClick={(e) => e.stopPropagation()}>
-        <Picture key={img.url} img={img} w={1800} priority className="animate-fade max-h-[80vh] min-h-[40vh] w-auto max-w-full object-contain max-md:max-h-[70vh] max-md:min-h-0" />
+      <figure className="flex max-h-[calc(86vh/var(--zoom))] max-w-[calc(78vw/var(--zoom))] flex-col items-center max-md:max-w-full max-md:px-4" onClick={(e) => e.stopPropagation()}>
+        <Picture key={img.url} img={img} w={1800} priority className="animate-fade max-h-[calc(80vh/var(--zoom))] min-h-[calc(40vh/var(--zoom))] w-auto max-w-full object-contain max-md:max-h-[70vh] max-md:min-h-0" />
         <figcaption className="mt-4 text-sm text-white/80">
           {state.index + 1} / {images.length}
           {img.alt ? ` · ${img.alt}` : ''}

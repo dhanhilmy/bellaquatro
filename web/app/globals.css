@@ -41,10 +41,61 @@
   }
 }
 
-/* Layout grid (designer's revision): 12 columns on desktop, 8 on tablets, 4 on phones.
-   Content is at most 1440px wide, centered, with at least the margin below on each side. */
+/* Desktop zoom (designer's revision): laptops show the 1920px frames scaled down, like browser
+   zoom at 75%, instead of 1920-sized type and buttons on a smaller screen. From 1280px up the page is
+   zoomed to width/1920 (in 40px steps, at least 0.75), so it always lays out at least 1920px wide.
+   Media queries still see the real screen width. Viewport units are zoomed too, so divide them by
+   --zoom: h-[calc(100vh/var(--zoom))]. */
 :root {
-  --grid-max: 1440px;
+  --zoom: 1;
+  @media (width >= 80rem) {
+    --zoom: 0.75;
+  }
+  @media (width >= 1480px) {
+    --zoom: 0.7708;
+  }
+  @media (width >= 1520px) {
+    --zoom: 0.7917;
+  }
+  @media (width >= 1560px) {
+    --zoom: 0.8125;
+  }
+  @media (width >= 1600px) {
+    --zoom: 0.8333;
+  }
+  @media (width >= 1640px) {
+    --zoom: 0.8542;
+  }
+  @media (width >= 1680px) {
+    --zoom: 0.875;
+  }
+  @media (width >= 1720px) {
+    --zoom: 0.8958;
+  }
+  @media (width >= 1760px) {
+    --zoom: 0.9167;
+  }
+  @media (width >= 1800px) {
+    --zoom: 0.9375;
+  }
+  @media (width >= 1840px) {
+    --zoom: 0.9583;
+  }
+  @media (width >= 1880px) {
+    --zoom: 0.9792;
+  }
+  @media (width >= 1920px) {
+    --zoom: 1;
+  }
+}
+html {
+  zoom: var(--zoom);
+}
+
+/* Layout grid: 12 columns on desktop, 8 on tablets, 4 on phones. Content is at most 1640px wide
+   (the frames' 140px margins at 1920), centered, with at least the margin below on each side. */
+:root {
+  --grid-max: 1640px;
   --grid-margin: 80px;
   --grid-gutter: 24px;
   --grid-cols: 12;

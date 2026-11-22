@@ -24,7 +24,7 @@ const seeAll = 'btn-outline-gold h-20 w-[276px] text-lg max-md:h-14 max-md:w-[22
 
 function Tile({p}: {p: ProductCard}) {
   return (
-    <Link href={productHref(p)} className="group relative block aspect-[537/447] overflow-hidden rounded-[3px]">
+    <Link href={productHref(p)} className="group relative col-span-4 block aspect-[537/447] overflow-hidden rounded-[3px]">
       <Picture img={p.image} w={700} ratio={447 / 537} className="size-full transition-transform duration-700 group-hover:scale-105" />
       <span className="card-shade absolute inset-0 opacity-0 transition-opacity group-hover:opacity-100 max-lg:opacity-100" />
       <span className="absolute bottom-6 left-7 translate-y-2 text-lg font-bold text-white opacity-0 transition-all group-hover:translate-y-0 group-hover:opacity-100 max-lg:translate-y-0 max-lg:opacity-100 max-md:bottom-4 max-md:left-5">
@@ -49,11 +49,11 @@ export default async function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative h-[clamp(640px,calc(100vh-112px),963px)] overflow-hidden max-md:h-[clamp(480px,calc(100svh-64px),640px)]">
+      <section className="relative h-[clamp(640px,calc(100vh/var(--zoom)-112px),963px)] overflow-hidden max-md:h-[clamp(480px,calc(100svh-64px),640px)]">
         <Picture img={home.heroImage} w={1920} priority className="absolute inset-0 size-full" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/10 to-transparent" />
-        <div className="wrap relative flex h-full flex-col justify-center">
-          <div className="pl-[140px] max-xl:pl-16 max-lg:pl-0">
+        <div className="wrap grid-12 relative h-full content-center">
+          <div className="col-start-2 col-end-[-1] max-lg:col-span-full">
             <h1 className="max-w-[420px] text-[60px] leading-[1.1] max-md:max-w-[300px] max-md:text-[40px] font-bold whitespace-pre-line text-white">{home.heroTitle}</h1>
             {home.heroButtonLabel && (
               <Link
@@ -69,10 +69,10 @@ export default async function Home() {
 
       {/* Spaces We've Shaped */}
       <section className="overflow-x-clip">
-        <div className="wrap flex items-center gap-16 pt-[42px] pb-10 max-xl:flex-col max-xl:items-start max-xl:gap-6 max-xl:pt-12">
-          <h2 className="title-gold shrink-0 text-[56px] max-lg:text-5xl max-md:text-4xl">{home.projectsTitle}</h2>
-          <p className="max-w-[560px] text-[22px] leading-[1.45] max-md:text-lg">{home.projectsText}</p>
-          <Link href="/projects/" className={`${seeAll} ml-auto shrink-0 max-xl:ml-0`}>
+        <div className="wrap grid-12 items-center pt-[42px] pb-10 max-xl:gap-y-6 max-xl:pt-12">
+          <h2 className="title-gold col-span-5 text-[56px] max-xl:col-span-full max-lg:text-5xl max-md:text-4xl">{home.projectsTitle}</h2>
+          <p className="col-span-4 text-[22px] leading-[1.45] max-xl:col-span-full max-xl:max-w-[560px] max-md:text-lg">{home.projectsText}</p>
+          <Link href="/projects/" className={`${seeAll} col-span-3 justify-self-end max-xl:col-span-full max-xl:justify-self-start`}>
             see all here
           </Link>
         </div>
@@ -88,11 +88,11 @@ export default async function Home() {
 
       {/* Explore What's New */}
       <section className="wrap pt-[66px] max-md:pt-12">
-        <div className="grid grid-cols-[1fr_1fr_1fr] items-start gap-[43px] max-xl:gap-8 max-lg:grid-cols-2 max-lg:gap-6 max-sm:grid-cols-1">
+        <div className="grid-12 items-start gap-y-[var(--grid-gutter)]">
           {fresh.map((p) => (
             <Tile key={p.slug} p={p} />
           ))}
-          <div className="pl-[52px] max-xl:pl-0 max-lg:order-first max-lg:col-span-2 max-sm:col-span-1">
+          <div className="col-span-4 max-xl:order-first max-xl:col-span-full">
             <h2 className="title-gold">{home.whatsNewTitle}</h2>
             <p className="mt-14 text-[22px] leading-[1.45] max-lg:mt-6 max-md:text-lg">{home.whatsNewText}</p>
             <Link href="/products/new/" className={`${seeAll} mt-14 max-lg:mt-8`}>
@@ -105,8 +105,8 @@ export default async function Home() {
 
       {/* Designer's Pick */}
       <section className="wrap pt-[66px] pb-[42px] max-md:pt-12">
-        <div className="grid grid-cols-[1fr_1fr_1fr] items-start gap-[43px] max-xl:gap-8 max-lg:grid-cols-2 max-lg:gap-6 max-sm:grid-cols-1">
-          <div className="max-lg:col-span-2 max-sm:col-span-1">
+        <div className="grid-12 items-start gap-y-[var(--grid-gutter)]">
+          <div className="col-span-4 max-xl:col-span-full">
             <h2 className="title-gold">{home.designersPickTitle}</h2>
             <p className="mt-[72px] text-[22px] leading-[1.45] max-lg:mt-6 max-md:text-lg">{home.designersPickText}</p>
             <Link href="/products/" className={`${seeAll} mt-14 max-lg:mt-8`}>
