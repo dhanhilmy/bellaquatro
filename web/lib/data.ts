@@ -46,6 +46,8 @@ const local = cache((): Local => {
   return JSON.parse(fs.readFileSync(file, 'utf8'))
 })
 
+// Next.js caches these responses in .next/cache/fetch-cache. The `prebuild` script in
+// package.json clears that folder so every build reads fresh content from Sanity.
 const fetchOr = async <K extends keyof Local>(query: string, key: K): Promise<Local[K]> =>
   client ? client.fetch<Local[K]>(query) : local()[key]
 
