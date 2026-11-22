@@ -17,6 +17,11 @@ export const MailIcon = ({className = 'size-6'}: P) => (
     <path d="m3 7 9 6 9-6" />
   </svg>
 )
+export const MenuIcon = ({className = 'size-6'}: P) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className={className} aria-hidden>
+    <path d="M4 7h16M4 12h16M4 17h16" />
+  </svg>
+)
 export const PinIcon = ({className = 'size-6'}: P) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={className} aria-hidden>
     <path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z" />

@@ -22,7 +22,7 @@ export default async function RootLayout({children}: {children: React.ReactNode}
   const settings = await getSettings()
   return (
     <html lang="en">
-      <body className="min-w-[1280px]">
+      <body className="overflow-x-clip">
         <Header siteName={settings.siteName} />
         <main>{children}</main>
         <Footer settings={settings} />
