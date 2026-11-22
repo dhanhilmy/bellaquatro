@@ -1,6 +1,6 @@
 import {CaseIcon} from '@sanity/icons'
 import {defineArrayMember, defineField, defineType} from 'sanity'
-import {orderField} from './objects'
+import {galleryMedia, galleryMediaSelect, orderField} from './objects'
 
 export const project = defineType({
   name: 'project',
@@ -50,5 +50,8 @@ export const project = defineType({
     {title: 'Newest', name: 'dateDesc', by: [{field: 'date', direction: 'desc'}]},
     {title: 'Sort order', name: 'order', by: [{field: 'order', direction: 'asc'}]},
   ],
-  preview: {select: {title: 'name', subtitle: 'location.name', media: 'gallery.0'}},
+  preview: {
+    select: {title: 'name', subtitle: 'location.name', ...galleryMediaSelect},
+    prepare: ({title, subtitle, ...media}) => ({title, subtitle, media: galleryMedia(media)}),
+  },
 })

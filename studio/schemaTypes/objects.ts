@@ -1,3 +1,4 @@
+import type {PreviewValue} from 'sanity'
 import {defineArrayMember, defineField, defineType} from 'sanity'
 
 export const imageWithAlt = defineType({
@@ -42,3 +43,17 @@ export const orderField = defineField({
   description: 'Lower numbers appear first',
   initialValue: 0,
 })
+
+// List previews for documents with a `gallery`: Sanity's preview store returns nothing for a path
+// that ends on an array index (`gallery.0`), so select the image's parts and rebuild it.
+// Keeping crop and hotspot makes the thumbnail match the Studio crop, like the website does.
+export const galleryMediaSelect = {
+  mediaAsset: 'gallery.0.asset',
+  mediaCrop: 'gallery.0.crop',
+  mediaHotspot: 'gallery.0.hotspot',
+}
+// PreviewValue types `media` as a React node, but Sanity also renders image objects (as with `media: 'logo'`).
+export const galleryMedia = ({mediaAsset, mediaCrop, mediaHotspot}: Record<string, unknown>) =>
+  (mediaAsset
+    ? {_type: 'image', asset: mediaAsset, crop: mediaCrop, hotspot: mediaHotspot}
+    : undefined) as unknown as PreviewValue['media']

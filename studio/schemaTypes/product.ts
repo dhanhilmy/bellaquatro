@@ -1,6 +1,6 @@
 import {PackageIcon} from '@sanity/icons'
 import {defineArrayMember, defineField, defineType} from 'sanity'
-import {orderField} from './objects'
+import {galleryMedia, galleryMediaSelect, orderField} from './objects'
 
 export const product = defineType({
   name: 'product',
@@ -72,11 +72,11 @@ export const product = defineType({
   ],
   orderings: [{title: 'Sort order', name: 'order', by: [{field: 'order', direction: 'asc'}]}],
   preview: {
-    select: {title: 'name', type: 'typeLabel', category: 'category.name', media: 'gallery.0'},
-    prepare: ({title, type, category, media}) => ({
+    select: {title: 'name', type: 'typeLabel', category: 'category.name', ...galleryMediaSelect},
+    prepare: ({title, type, category, ...media}) => ({
       title: type ? `${title} ${type}` : title,
       subtitle: category,
-      media,
+      media: galleryMedia(media),
     }),
   },
 })
