@@ -26,7 +26,7 @@ export default function ProductCard({product, size = 'lg'}: {product: P; size?: 
       )}
       <span
         className={`absolute font-bold text-white ${
-          sm ? 'bottom-3 left-4 max-w-[100px] text-[9px] leading-tight' : 'bottom-7 left-8 max-w-[180px] text-lg leading-tight'
+          sm ? 'bottom-3 left-4 max-w-[100px] text-[9px] leading-tight' : 'inset-x-8 bottom-7 max-w-[180px] text-lg leading-tight'
         }`}
       >
         {productTitle(product)}
