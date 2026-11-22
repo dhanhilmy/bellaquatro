@@ -32,7 +32,8 @@ export const project = defineType({
       type: 'array',
       of: [defineArrayMember({type: 'imageWithAlt'})],
       options: {layout: 'grid'},
-      validation: (r) => r.min(1),
+      // required() also blocks a gallery that was never added (an empty array is removed, so min(1) alone passes)
+      validation: (r) => r.required().min(1),
     }),
     defineField({
       name: 'productsUsed',

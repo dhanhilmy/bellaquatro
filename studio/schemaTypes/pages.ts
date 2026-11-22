@@ -148,7 +148,7 @@ export const siteSettings = defineType({
     {name: 'seo', title: 'SEO'},
   ],
   fields: [
-    defineField({name: 'siteName', type: 'string', group: 'general'}),
+    defineField({name: 'siteName', type: 'string', group: 'general', validation: (r) => r.required()}),
     defineField({name: 'tagline', type: 'string', group: 'general'}),
     defineField({name: 'ctaTitle', title: 'Call-to-action banner title', type: 'string', group: 'general'}),
     defineField({name: 'ctaButton', title: 'Call-to-action button label', type: 'string', group: 'general'}),
@@ -164,7 +164,7 @@ export const siteSettings = defineType({
       title: 'WhatsApp number (international, digits only, e.g. 6281200000000)',
       type: 'string',
       group: 'contact',
-      validation: (r) => r.regex(/^\d{8,15}$/),
+      validation: (r) => r.required().regex(/^\d{8,15}$/),
     }),
     defineField({
       name: 'whatsappTemplate',
