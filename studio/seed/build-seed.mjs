@@ -101,35 +101,35 @@ const slug = (current) => ({_type: 'slug', current})
 
 const docs = []
 for (const [i, c] of C.categories.entries()) {
-  docs.push({_id: `category.${c.slug}`, _type: 'category', name: c.name, slug: slug(c.slug), description: c.description, coverImage: asset(c.cover), order: i})
+  docs.push({_id: `category-${c.slug}`, _type: 'category', name: c.name, slug: slug(c.slug), description: c.description, coverImage: asset(c.cover), order: i})
 }
 for (const p of C.products) {
   docs.push({
-    _id: `product.${p.slug}`,
+    _id: `product-${p.slug}`,
     _type: 'product',
     name: p.name,
     slug: slug(p.slug),
-    category: ref(`category.${p.category}`),
+    category: ref(`category-${p.category}`),
     typeLabel: p.typeLabel,
     description: blocks(p.description),
     gallery: p.gallery.map((g) => withKey(asset(g))),
     specs: p.specs,
     isNew: p.isNew,
     isDesignersPick: p.isDesignersPick,
-    relatedProducts: p.relatedProducts.map((s) => refK(`product.${s}`)),
+    relatedProducts: p.relatedProducts.map((s) => refK(`product-${s}`)),
     order: p.order,
   })
 }
 for (const l of C.locations) {
-  docs.push({_id: `location.${l.slug}`, _type: 'location', name: l.name, slug: slug(l.slug), order: l.order})
+  docs.push({_id: `location-${l.slug}`, _type: 'location', name: l.name, slug: slug(l.slug), order: l.order})
 }
 for (const p of C.projects) {
   docs.push({
-    _id: `project.${p.slug}`,
+    _id: `project-${p.slug}`,
     _type: 'project',
     name: p.name,
     slug: slug(p.slug),
-    location: ref(`location.${p.location}`),
+    location: ref(`location-${p.location}`),
     date: p.date,
     status: p.status,
     projectTypes: p.projectTypes,
@@ -138,14 +138,14 @@ for (const p of C.projects) {
     workingHours: p.workingHours,
     description: blocks(p.description),
     gallery: p.gallery.map((g) => withKey(asset(g))),
-    productsUsed: p.productsUsed.map((s) => refK(`product.${s}`)),
+    productsUsed: p.productsUsed.map((s) => refK(`product-${s}`)),
     showOnHome: p.showOnHome,
     order: p.order,
   })
 }
 for (const p of C.partners) {
   docs.push({
-    _id: `partner.${p.slug}`,
+    _id: `partner-${p.slug}`,
     _type: 'partner',
     name: p.name,
     url: p.url,
