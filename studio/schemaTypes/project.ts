@@ -1,3 +1,4 @@
+import {CaseIcon} from '@sanity/icons'
 import {defineArrayMember, defineField, defineType} from 'sanity'
 import {orderField} from './objects'
 
@@ -5,6 +6,7 @@ export const project = defineType({
   name: 'project',
   title: 'Project',
   type: 'document',
+  icon: CaseIcon,
   fields: [
     defineField({name: 'name', type: 'string', validation: (r) => r.required()}),
     defineField({name: 'slug', type: 'slug', options: {source: 'name'}, validation: (r) => r.required()}),

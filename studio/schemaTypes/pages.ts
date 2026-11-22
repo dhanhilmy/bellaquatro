@@ -1,3 +1,4 @@
+import {CogIcon, EnvelopeIcon, HomeIcon, ImagesIcon, InfoOutlineIcon} from '@sanity/icons'
 import {defineArrayMember, defineField, defineType} from 'sanity'
 
 const card = (name: string, withImage = false) =>
@@ -16,6 +17,7 @@ export const homePage = defineType({
   name: 'homePage',
   title: 'Home page',
   type: 'document',
+  icon: HomeIcon,
   groups: [
     {name: 'hero', title: 'Hero', default: true},
     {name: 'sections', title: 'Sections'},
@@ -60,6 +62,7 @@ export const projectsPage = defineType({
   name: 'projectsPage',
   title: 'Projects page',
   type: 'document',
+  icon: ImagesIcon,
   fields: [
     defineField({name: 'title', type: 'string'}),
     defineField({name: 'text', type: 'text', rows: 2}),
@@ -72,6 +75,7 @@ export const aboutPage = defineType({
   name: 'aboutPage',
   title: 'About page',
   type: 'document',
+  icon: InfoOutlineIcon,
   groups: [
     {name: 'hero', title: 'Hero', default: true},
     {name: 'reasons', title: 'Why us'},
@@ -127,6 +131,7 @@ export const contactPage = defineType({
   name: 'contactPage',
   title: 'Contact page',
   type: 'document',
+  icon: EnvelopeIcon,
   fields: [
     defineField({name: 'mapTitle', title: 'Map card title', type: 'string'}),
     defineField({name: 'title', type: 'string'}),
@@ -142,6 +147,7 @@ export const siteSettings = defineType({
   name: 'siteSettings',
   title: 'Site settings',
   type: 'document',
+  icon: CogIcon,
   groups: [
     {name: 'general', title: 'General', default: true},
     {name: 'contact', title: 'Contact & WhatsApp'},

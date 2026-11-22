@@ -1,3 +1,4 @@
+import {PackageIcon} from '@sanity/icons'
 import {defineArrayMember, defineField, defineType} from 'sanity'
 import {orderField} from './objects'
 
@@ -5,6 +6,7 @@ export const product = defineType({
   name: 'product',
   title: 'Product',
   type: 'document',
+  icon: PackageIcon,
   groups: [
     {name: 'main', title: 'Main', default: true},
     {name: 'specs', title: 'Specifications'},

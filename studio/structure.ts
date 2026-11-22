@@ -1,7 +1,12 @@
 import type {StructureResolver} from 'sanity/structure'
 
+// Singletons use the icon defined on their schema type (studio/schemaTypes/pages.ts)
 const singleton = (S: Parameters<StructureResolver>[0], type: string, title: string) =>
-  S.listItem().title(title).id(type).child(S.document().schemaType(type).documentId(type).title(title))
+  S.listItem()
+    .title(title)
+    .id(type)
+    .icon(S.context.schema.get(type)?.icon)
+    .child(S.document().schemaType(type).documentId(type).title(title))
 
 export const structure: StructureResolver = (S) =>
   S.list()

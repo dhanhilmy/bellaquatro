@@ -1,3 +1,4 @@
+import {TagIcon} from '@sanity/icons'
 import {defineField, defineType} from 'sanity'
 import {orderField} from './objects'
 
@@ -5,6 +6,7 @@ export const category = defineType({
   name: 'category',
   title: 'Product category',
   type: 'document',
+  icon: TagIcon,
   fields: [
     defineField({name: 'name', type: 'string', validation: (r) => r.required()}),
     defineField({name: 'slug', type: 'slug', options: {source: 'name'}, validation: (r) => r.required()}),
