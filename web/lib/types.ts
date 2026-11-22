@@ -1,6 +1,14 @@
 import type {PortableTextBlock} from '@portabletext/react'
 
-export type Img = {url: string; alt?: string}
+// Sanity images also carry their asset id and the editor's crop and hotspot, which lib/image.ts uses
+// to frame the image around the hotspot. Local seed images (Unsplash) only have url and alt.
+export type Img = {
+  url: string
+  alt?: string
+  assetId?: string
+  crop?: {top: number; bottom: number; left: number; right: number}
+  hotspot?: {x: number; y: number; width: number; height: number}
+}
 
 export type Seo = {title?: string; description?: string; image?: Img}
 

@@ -4,7 +4,7 @@
 // safely and a half-filled document in the Studio can't break the build.
 const list = (expr: string) => `coalesce(${expr}, [])[defined(@)]`
 const refs = (expr: string) => `coalesce(${expr}, [])[defined(slug)]`
-const img = `{"url": asset->url, alt}`
+const img = `{"url": asset->url, alt, "assetId": asset->_id, crop, hotspot}`
 const seo = `"seo": seo{title, description, "image": image${img}}`
 const card = `{"slug": slug.current, name, typeLabel, "category": category->{"slug": slug.current, name}, "image": gallery[0]${img}, isNew, order}`
 
