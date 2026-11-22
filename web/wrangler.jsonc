@@ -1,0 +1,13 @@
+// Cloudflare Workers config for deploying the static export.
+// `npm run build` writes plain HTML/CSS/JS to ./out; Wrangler uploads that folder as static assets.
+// Having this file stops `wrangler deploy` from auto-configuring OpenNext (server-side Next.js),
+// which this site does not use.
+{
+  "name": "bellaquatro",
+  "compatibility_date": "2026-11-22",
+  "assets": {
+    "directory": "./out",
+    // serve out/404.html (our not-found page) for unknown URLs, with a 404 status
+    "not_found_handling": "404-page"
+  }
+}
