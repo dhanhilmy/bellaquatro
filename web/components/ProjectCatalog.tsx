@@ -25,12 +25,16 @@ export default function ProjectCatalog({projects, locations}: {projects: Project
       return sort === 'oldest' ? d : -d
     })
 
-  const loc = locations.find((l) => selected.location.length === 1 && l.slug === selected.location[0])
+  // "Projects in Bali", "Projects in Jakarta & Bali", "Projects in Bali, Jakarta & Singapore"
+  const locNames = locations.filter((l) => selected.location.includes(l.slug)).map((l) => l.name)
+  const title = locNames.length
+    ? `Projects in ${locNames.length > 1 ? `${locNames.slice(0, -1).join(', ')} & ${locNames.at(-1)}` : locNames[0]}`
+    : 'All Projects'
 
   return (
     <div className="min-w-0 flex-1">
       <ListingBar
-        title={loc ? `Projects in ${loc.name}` : 'All Projects'}
+        title={title}
         count={items.length}
         filters={[
           {key: 'location', title: 'Location', options: locations.map((l) => ({value: l.slug, label: l.name}))},

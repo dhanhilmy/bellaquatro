@@ -7,7 +7,10 @@ const EMPTY: Values = {firstName: '', lastName: '', phone: '', email: '', compan
 function validate(v: Values) {
   const e: Partial<Record<keyof Values, string>> = {}
   if (!v.firstName.trim()) e.firstName = 'Please enter your first name.'
-  if (!/^\d{8,13}$/.test(v.phone.replace(/[\s-]/g, ''))) e.phone = 'Enter 8–13 digits, without the leading 0.'
+  // +62 is already shown in front of the field, so the number must not start with 0 (0812… → 812…)
+  const phone = v.phone.replace(/[\s-]/g, '')
+  if (phone.startsWith('0')) e.phone = 'Leave out the leading 0, we already add +62.'
+  else if (!/^[1-9]\d{7,12}$/.test(phone)) e.phone = 'Enter 8–13 digits, without the leading 0.'
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) e.email = 'Please enter a valid email address.'
   if (v.message.trim().length < 10) e.message = 'Tell us a little more (at least 10 characters).'
   return e

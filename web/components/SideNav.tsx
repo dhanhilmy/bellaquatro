@@ -30,17 +30,26 @@ export default function SideNav({kind, groups}: Props) {
   const pathname = usePathname() || ''
   const params = useSearchParams()
   const router = useRouter()
-  const [q, setQ] = useState(params.get('q') ?? '')
+  // The search box mirrors ?q= in the URL. When the URL changes elsewhere (the × on the search chip,
+  // a sidebar link), copy the new value in, so the box never shows a search that is no longer applied.
+  const urlQ = params.get('q') ?? ''
+  const [q, setQ] = useState(urlQ)
+  const [syncedQ, setSyncedQ] = useState(urlQ)
+  if (urlQ !== syncedQ) {
+    setSyncedQ(urlQ)
+    setQ(urlQ)
+  }
   const [navOpen, setNavOpen] = useState(false) // below 1024px the link tree is collapsed
 
   const base = `/${kind}/`
   const isProducts = kind === 'products'
   const newHref = isProducts ? '/products/new/' : '/projects/?status=ongoing'
-  const loc = params.get('location')
+  // the filter popup can select several locations: ?location=jakarta,bali
+  const locs = (params.get('location') ?? '').split(',').filter(Boolean)
 
-  const isNewActive = isProducts ? pathname.startsWith('/products/new') : params.get('status') === 'ongoing' && !loc
+  const isNewActive = isProducts ? pathname.startsWith('/products/new') : params.get('status') === 'ongoing' && !locs.length
   const isGroupActive = (href: string) =>
-    isProducts ? pathname.startsWith(href) : loc !== null && href.endsWith(`location=${loc}`)
+    isProducts ? pathname.startsWith(href) : locs.some((l) => href.endsWith(`location=${l}`))
   const isAllActive = !isNewActive && !groups.some((g) => isGroupActive(g.href))
 
   const submit = (e: React.FormEvent) => {
