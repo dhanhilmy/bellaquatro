@@ -20,13 +20,13 @@ export default function ProductCard({product, size = 'lg'}: {product: P; size?: 
       />
       <div className="card-shade absolute inset-0" />
       {product.isNew && !sm && (
-        <span className="absolute top-[22px] right-0 rounded-l-[3px] bg-gold px-3.5 py-2 text-xs font-bold text-white">
+        <span className="absolute top-[22px] right-0 rounded-l-[3px] bg-gold px-3.5 py-2 text-xs max-md:top-3 max-md:px-2.5 max-md:py-1.5 font-bold text-white">
           new
         </span>
       )}
       <span
         className={`absolute font-bold text-white ${
-          sm ? 'bottom-3 left-4 max-w-[100px] text-[9px] leading-tight' : 'inset-x-8 bottom-7 max-w-[180px] text-lg leading-tight'
+          sm ? 'bottom-3 left-4 max-w-[100px] text-[9px] leading-tight' : 'inset-x-8 bottom-7 max-w-[180px] text-lg leading-tight max-md:inset-x-4 max-md:bottom-4 max-md:text-[15px]'
         }`}
       >
         {productTitle(product)}

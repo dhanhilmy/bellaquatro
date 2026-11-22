@@ -52,7 +52,7 @@ export default function ProjectCatalog({projects, locations}: {projects: Project
         onClearQuery={clearQuery}
       />
       {items.length ? (
-        <div className="mt-7 grid grid-cols-4 gap-[18px]">
+        <div className="mt-7 grid grid-cols-4 gap-[18px] max-xl:grid-cols-3 max-md:mt-4 max-md:grid-cols-2 max-md:gap-3">
           {items.map((p) => (
             <ProjectCard key={p.slug} project={p} />
           ))}

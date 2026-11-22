@@ -48,7 +48,7 @@ export default function ProductCatalog({
         onClearQuery={clearQuery}
       />
       {items.length ? (
-        <div className="mt-4 grid grid-cols-4 gap-4">
+        <div className="mt-4 grid grid-cols-4 gap-4 max-xl:grid-cols-3 max-md:grid-cols-2 max-md:gap-3">
           {items.map((p) => (
             <ProductCard key={p.slug} product={p} />
           ))}

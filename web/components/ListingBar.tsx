@@ -79,20 +79,20 @@ export default function ListingBar(props: Props) {
   const btn = 'mt-3 h-9 w-full rounded-[3px] text-xs font-bold'
 
   return (
-    <div className="flex h-[79px] items-stretch" ref={ref}>
-      <div className="bar-fade flex flex-1 items-center gap-4 rounded-l-[3px] px-8">
-        <h2 className="text-2xl font-bold text-ink">{props.title}</h2>
-        <span className="text-sm text-muted">({props.count})</span>
+    <div className="flex h-[79px] items-stretch max-md:h-16" ref={ref}>
+      <div className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-[3px] px-8 max-md:gap-2 max-md:px-4">
+        <h2 className="truncate text-2xl font-bold text-ink max-md:text-lg">{props.title}</h2>
+        <span className="shrink-0 text-sm text-muted">({props.count})</span>
         {props.query && (
           <button
             onClick={props.onClearQuery}
-            className="flex items-center gap-1 rounded-full bg-white px-3 py-1 text-sm text-ink hover:text-gold"
+            className="flex min-w-0 shrink items-center gap-1 rounded-full bg-white px-3 py-1 text-sm text-ink hover:text-gold"
           >
-            “{props.query}” <CloseIcon className="size-3.5" />
+            <span className="truncate">“{props.query}”</span> <CloseIcon className="size-3.5 shrink-0" />
           </button>
         )}
       </div>
-      <div className="relative flex w-[122px] items-center justify-center gap-2 rounded-r-[3px] bg-gold">
+      <div className="relative flex w-[122px] shrink-0 items-center justify-center gap-2 rounded-r-[3px] bg-gold">
         {props.filters.length > 0 && (
           <button
             onClick={() => toggle('filter')}

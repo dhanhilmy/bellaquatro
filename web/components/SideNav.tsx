@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import {usePathname, useRouter, useSearchParams} from 'next/navigation'
 import {useState} from 'react'
-import {SearchIcon} from './Icons'
+import {ChevronIcon, SearchIcon} from './Icons'
 
 type Item = {label: string; href: string}
 
@@ -14,7 +14,7 @@ type Props = {
 function Tt() {
   // decorative "tt" mark from the design, drawn in a slightly lighter olive
   return (
-    <svg viewBox="0 0 170 470" className="pointer-events-none absolute right-0 bottom-0 h-[470px]" aria-hidden>
+    <svg viewBox="0 0 170 470" className="pointer-events-none absolute right-0 bottom-0 h-[470px] max-lg:hidden" aria-hidden>
       <g fill="#3d3f2e">
         <path d="M70 0h56v60a40 40 0 0 0 40 40h4v72H70z" />
         <rect x="0" y="216" width="170" height="30" />
@@ -31,6 +31,7 @@ export default function SideNav({kind, groups}: Props) {
   const params = useSearchParams()
   const router = useRouter()
   const [q, setQ] = useState(params.get('q') ?? '')
+  const [navOpen, setNavOpen] = useState(false) // below 1024px the link tree is collapsed
 
   const base = `/${kind}/`
   const isProducts = kind === 'products'
@@ -52,27 +53,37 @@ export default function SideNav({kind, groups}: Props) {
   const sub = (active: boolean) => `block text-lg ${active ? 'font-bold text-gold' : 'text-white hover:text-gold'}`
 
   return (
-    <aside className="relative w-[477px] shrink-0 self-start overflow-hidden rounded-t-md bg-olive">
-      <div className="flex h-[83px] bg-mist">
-        <div className="flex w-[239px] items-center justify-center rounded-tl-md bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase">
+    <aside className="relative w-[477px] shrink-0 self-start overflow-hidden rounded-t-md bg-olive max-xl:w-[340px] max-lg:w-full max-lg:self-stretch">
+      <div className="flex h-[83px] bg-mist max-md:h-14">
+        <div className="flex w-[239px] max-xl:w-[170px] items-center justify-center rounded-tl-md bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase">
           {kind}
         </div>
       </div>
-      <div className="relative px-16 pt-11 pb-14">
-        <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-[3px] bg-white" role="search">
+      <div className="relative px-16 pt-11 pb-14 max-xl:px-9 max-lg:py-6 max-md:px-5">
+        <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-[3px] bg-white max-xl:w-full" role="search">
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="looking for something?"
             aria-label={`Search ${kind}`}
-            className="min-w-0 flex-1 px-10 text-sm text-ink placeholder:text-muted/70 focus:outline-none"
+            className="min-w-0 flex-1 px-10 text-sm max-md:px-4 max-md:text-base text-ink placeholder:text-muted/70 focus:outline-none"
           />
           <button type="submit" aria-label="Search" className="grid w-[73px] place-items-center bg-[#d9d9d9] text-white">
             <SearchIcon className="size-4" />
           </button>
         </form>
 
-        <nav className="relative z-10 mt-10 space-y-[26px]">
+        <button
+          type="button"
+          onClick={() => setNavOpen((o) => !o)}
+          aria-expanded={navOpen}
+          aria-controls="catalog-nav"
+          className="mt-5 flex w-full items-center justify-between text-lg font-bold text-white lg:hidden"
+        >
+          Browse {isProducts ? 'categories' : 'locations'}
+          <ChevronIcon dir={navOpen ? 'up' : 'down'} className="size-5" />
+        </button>
+        <nav id="catalog-nav" className={`relative z-10 mt-10 space-y-[26px] max-lg:mt-6 ${navOpen ? '' : 'max-lg:hidden'}`}>
           <Link href="/" className={top}>
             Home
           </Link>
