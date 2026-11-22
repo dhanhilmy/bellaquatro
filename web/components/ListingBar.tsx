@@ -75,12 +75,12 @@ export default function ListingBar(props: Props) {
 
   const activeFilters = Object.values(props.selected).flat().length
 
-  const panel = 'absolute top-full right-0 z-30 w-[210px] bg-gold p-6 text-white shadow-[0_6px_16px_rgba(0,0,0,0.25)]'
-  const btn = 'mt-3 h-9 w-full rounded-[3px] text-xs font-bold'
+  const panel = 'absolute top-full right-0 z-30 w-[210px] rounded-base bg-gold p-6 text-white shadow-[0_6px_16px_rgba(0,0,0,0.25)]'
+  const btn = 'mt-3 h-9 w-full rounded-base text-xs font-bold'
 
   return (
     <div className="flex h-[79px] items-stretch max-md:h-16" ref={ref}>
-      <div className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-[3px] px-8 max-md:gap-2 max-md:px-4">
+      <div className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-base px-8 max-md:gap-2 max-md:px-4">
         <h2 className="truncate text-2xl font-bold text-ink max-md:text-lg">{props.title}</h2>
         <span className="shrink-0 text-sm text-muted">({props.count})</span>
         {props.query && (
@@ -92,7 +92,7 @@ export default function ListingBar(props: Props) {
           </button>
         )}
       </div>
-      <div className="relative flex w-[122px] shrink-0 items-center justify-center gap-2 rounded-r-[3px] bg-gold">
+      <div className="relative flex w-[122px] shrink-0 items-center justify-center gap-2 rounded-r-base bg-gold">
         {props.filters.length > 0 && (
           <button
             onClick={() => toggle('filter')}

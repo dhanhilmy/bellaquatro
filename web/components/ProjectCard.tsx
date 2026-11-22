@@ -7,7 +7,7 @@ import type {Project} from '@/lib/types'
 
 export default function ProjectCard({project: p}: {project: Project}) {
   return (
-    <Link href={projectHref(p.slug)} className="group relative block aspect-[241/301] overflow-hidden rounded-[3px]">
+    <Link href={projectHref(p.slug)} className="group relative block aspect-[241/301] overflow-hidden rounded-base">
       <Picture
         img={p.gallery[0]}
         w={340}

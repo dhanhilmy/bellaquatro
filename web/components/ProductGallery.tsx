@@ -14,10 +14,10 @@ export default function ProductGallery({images, isNew, below, aside}: Props) {
           `contents` lets the left column's children join the grid so `order` can rearrange them. */}
       <div className="grid grid-cols-[1fr_260px] gap-4 max-xl:grid-cols-1">
         <div className="max-xl:contents">
-          <button onClick={() => lb.open(0)} className="relative block w-full overflow-hidden rounded-[3px] max-xl:order-1" aria-label="Open photo gallery">
+          <button onClick={() => lb.open(0)} className="relative block w-full overflow-hidden rounded-base max-xl:order-1" aria-label="Open photo gallery">
             <Picture img={images[0]} w={1000} ratio={452 / 812} priority className="aspect-[812/452] w-full" />
             {isNew && (
-              <span className="absolute top-[30px] right-0 rounded-l-[3px] bg-gold px-3.5 py-2 text-xs font-bold text-white max-md:top-4">new</span>
+              <span className="absolute top-[30px] right-0 rounded-l-base bg-gold px-3.5 py-2 text-xs font-bold text-white max-md:top-4">new</span>
             )}
           </button>
           <div className="max-xl:order-3">{below}</div>

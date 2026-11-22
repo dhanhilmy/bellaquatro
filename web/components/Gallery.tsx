@@ -74,7 +74,7 @@ export function MoreTile({count, onClick, className = ''}: {count: number; onCli
   return (
     <button
       onClick={onClick}
-      className={`grid place-items-center rounded-[3px] bg-black text-[26px] font-bold text-white transition-colors hover:bg-olive ${className}`}
+      className={`grid place-items-center rounded-base bg-black text-[26px] font-bold text-white transition-colors hover:bg-olive ${className}`}
       aria-label={`View all ${count} more photos`}
     >
       {count}+
@@ -84,7 +84,7 @@ export function MoreTile({count, onClick, className = ''}: {count: number; onCli
 
 export function Thumb({img, onClick, className = ''}: {img: Img; onClick: () => void; className?: string}) {
   return (
-    <button onClick={onClick} className={`overflow-hidden rounded-[3px] ${className}`} aria-label="Open photo">
+    <button onClick={onClick} className={`overflow-hidden rounded-base ${className}`} aria-label="Open photo">
       <Picture img={img} w={260} ratio={1} className="size-full transition-transform duration-500 hover:scale-105" />
     </button>
   )

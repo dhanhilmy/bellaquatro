@@ -31,7 +31,7 @@ export default async function AboutPage() {
             {a.stats.map((s) => (
               <div
                 key={s.label}
-                className="bg-gold-gradient flex h-[232px] w-[397px] flex-col max-xl:w-auto max-xl:flex-1 max-lg:h-[180px] max-md:h-[140px] items-center justify-center text-white shadow-[0_6px_16px_rgba(0,0,0,0.2)]"
+                className="bg-gold-gradient flex h-[232px] rounded-base w-[397px] flex-col max-xl:w-auto max-xl:flex-1 max-lg:h-[180px] max-md:h-[140px] items-center justify-center text-white shadow-[0_6px_16px_rgba(0,0,0,0.2)]"
               >
                 <span className="text-[100px] leading-none font-bold max-lg:text-[72px] max-md:text-[56px]">{s.value}</span>
                 <span className="mt-4 text-2xl max-lg:mt-2 max-lg:text-xl max-md:text-lg">{s.label}</span>
@@ -46,7 +46,7 @@ export default async function AboutPage() {
         <div className="absolute inset-x-0 top-[305px] bottom-0 bg-mist max-xl:top-[22vw]" aria-hidden />
         <div className="wrap relative">
           <div className="pl-[140px] max-xl:pl-0">
-            <Picture img={a.featureImage} w={1400} ratio={612 / 1376} className="aspect-[1376/612] w-full max-w-[1376px] rounded-[3px]" />
+            <Picture img={a.featureImage} w={1400} ratio={612 / 1376} className="aspect-[1376/612] w-full max-w-[1376px] rounded-base" />
           </div>
           {/* Reasons */}
           <div className="grid grid-cols-[1fr_820px] gap-12 pt-[54px] pb-[54px] max-xl:grid-cols-1 max-xl:gap-10 max-md:pt-10 max-md:pb-10">
@@ -75,7 +75,7 @@ export default async function AboutPage() {
         <p className="mx-auto mt-9 max-w-[720px] text-lg leading-[1.75] max-md:mt-5 max-md:text-base">{a.serviceText}</p>
         <div className="mt-6 grid grid-cols-4 gap-4 max-xl:grid-cols-2 max-sm:grid-cols-1">
           {a.services.map((s) => (
-            <div key={s.title} className="group relative aspect-[397/664] overflow-hidden rounded-[3px] text-white max-xl:aspect-[4/5]">
+            <div key={s.title} className="group relative aspect-[397/664] overflow-hidden rounded-base text-white max-xl:aspect-[4/5]">
               <Picture img={s.image} w={500} ratio={664 / 397} className="absolute inset-0 size-full transition-transform duration-700 group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/30 to-olive/95" />
               <div className="absolute inset-x-8 bottom-[58px] max-lg:bottom-10 max-md:inset-x-6 max-md:bottom-8">

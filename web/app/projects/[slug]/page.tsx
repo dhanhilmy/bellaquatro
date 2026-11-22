@@ -72,7 +72,7 @@ export default async function ProjectPage({params}: {params: Params}) {
         <article className="min-w-0 flex-1">
           <header className="flex items-center gap-12 max-md:gap-4">
             <h1 className="title-gold">{project.name}</h1>
-            <div className="bar-fade h-[79px] min-w-[120px] flex-1 rounded-[3px] max-xl:min-w-12 max-md:h-12" />
+            <div className="bar-fade h-[79px] min-w-[120px] flex-1 rounded-base max-xl:min-w-12 max-md:h-12" />
           </header>
           <div className="mt-9 max-md:mt-6">
             <ProjectGallery images={project.gallery} panel={panel} types={project.projectTypes} />

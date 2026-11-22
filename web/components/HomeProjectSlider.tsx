@@ -14,7 +14,7 @@ export default function HomeProjectSlider({projects}: {projects: Project[]}) {
   if (!p) return null
   return (
     <div className="grid-12 h-[449px] max-lg:h-[380px] max-md:h-auto" onMouseEnter={pause} onMouseLeave={resume}>
-      <Link href={projectHref(p.slug)} className="relative col-span-7 block overflow-hidden max-xl:col-span-5 max-md:col-span-full max-md:h-[240px]" aria-label={p.name}>
+      <Link href={projectHref(p.slug)} className="relative col-span-7 block overflow-hidden rounded-l-base max-md:rounded-l-none max-md:rounded-t-base max-xl:col-span-5 max-md:col-span-full max-md:h-[240px]" aria-label={p.name}>
         <Picture key={p.slug} img={p.gallery[0]} w={1000} ratio={449 / 980} className="animate-fade size-full" />
         <span className="absolute top-[30px] right-[30px] max-md:top-4 max-md:right-4">
           <StatusBadge status={p.status} size="lg" />

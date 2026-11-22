@@ -36,7 +36,7 @@ export default function ContactForm({successMessage}: {successMessage?: string})
 
   if (sent) {
     return (
-      <div className="flex min-h-[600px] flex-col items-center justify-center rounded-[3px] bg-white p-12 max-md:min-h-[400px] max-md:p-6 text-center" role="status">
+      <div className="flex min-h-[600px] flex-col items-center justify-center rounded-base bg-white p-12 max-md:min-h-[400px] max-md:p-6 text-center" role="status">
         <div className="grid size-16 place-items-center rounded-full bg-gold text-3xl text-white">✓</div>
         <p className="mt-6 text-2xl font-bold text-ink">Thanks, {v.firstName}!</p>
         <p className="mt-3 max-w-md text-muted">{successMessage}</p>
@@ -55,7 +55,7 @@ export default function ContactForm({successMessage}: {successMessage?: string})
 
   const label = 'mb-4 block text-xl font-bold text-ink max-md:mb-2 max-md:text-lg'
   const field = (err?: string, tall = false) =>
-    `${tall ? 'h-[255px] py-6 text-left max-md:h-[200px]' : 'h-[73px] text-center max-md:h-14'} w-full rounded-[3px] bg-white px-6 text-xl text-ink placeholder:text-muted/80 max-md:px-4 max-md:text-base focus:outline-2 focus:outline-gold ${
+    `${tall ? 'h-[255px] py-6 text-left max-md:h-[200px]' : 'h-[73px] text-center max-md:h-14'} w-full rounded-base bg-white px-6 text-xl text-ink placeholder:text-muted/80 max-md:px-4 max-md:text-base focus:outline-2 focus:outline-gold ${
       err ? 'outline-2 outline-red-500' : ''
     }`
   const Err = ({k}: {k: keyof Values}) =>
@@ -87,7 +87,7 @@ export default function ContactForm({successMessage}: {successMessage?: string})
           Phone
         </label>
         <div className="flex">
-          <span className="grid h-[73px] w-[121px] shrink-0 place-items-center rounded-l-[3px] bg-[#f2f2f2] text-xl font-bold text-ink max-md:h-14 max-md:w-20 max-md:text-base">+62</span>
+          <span className="grid h-[73px] w-[121px] shrink-0 place-items-center rounded-l-base bg-[#f2f2f2] text-xl font-bold text-ink max-md:h-14 max-md:w-20 max-md:text-base">+62</span>
           <input id="phone" inputMode="tel" value={v.phone} onChange={set('phone')} placeholder="Your Phone Number" className={`${field(errors.phone)} rounded-l-none`} aria-invalid={!!errors.phone} aria-describedby="phone-error" />
         </div>
         <Err k="phone" />
@@ -121,7 +121,7 @@ export default function ContactForm({successMessage}: {successMessage?: string})
         />
         <Err k="message" />
       </div>
-      <button type="submit" className="bg-gold-gradient mt-4 h-[80px] w-full rounded-[3px] text-xl max-md:h-16 max-md:text-lg font-bold text-white hover:brightness-105">
+      <button type="submit" className="bg-gold-gradient mt-4 h-[80px] w-full rounded-base text-xl max-md:h-16 max-md:text-lg font-bold text-white hover:brightness-105">
         Submit
       </button>
     </form>

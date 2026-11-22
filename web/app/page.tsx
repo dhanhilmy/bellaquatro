@@ -24,7 +24,7 @@ const seeAll = 'btn-outline-gold h-20 w-[276px] text-lg max-md:h-14 max-md:w-[22
 
 function Tile({p}: {p: ProductCard}) {
   return (
-    <Link href={productHref(p)} className="group relative col-span-4 block aspect-[537/447] overflow-hidden rounded-[3px]">
+    <Link href={productHref(p)} className="group relative col-span-4 block aspect-[537/447] overflow-hidden rounded-base">
       <Picture img={p.image} w={700} ratio={447 / 537} className="size-full transition-transform duration-700 group-hover:scale-105" />
       <span className="card-shade absolute inset-0 opacity-0 transition-opacity group-hover:opacity-100 max-lg:opacity-100" />
       <span className="absolute bottom-6 left-7 translate-y-2 text-lg font-bold text-white opacity-0 transition-all group-hover:translate-y-0 group-hover:opacity-100 max-lg:translate-y-0 max-lg:opacity-100 max-md:bottom-4 max-md:left-5">
@@ -58,7 +58,7 @@ export default async function Home() {
             {home.heroButtonLabel && (
               <Link
                 href={home.heroButtonLink || '/products/'}
-                className="mt-7 inline-flex h-[72px] w-[246px] max-md:h-14 max-md:w-[200px] items-center justify-center bg-gold text-base font-bold text-white transition-colors hover:bg-gold-dark"
+                className="mt-7 inline-flex h-[72px] w-[246px] max-md:h-14 max-md:w-[200px] items-center justify-center rounded-base bg-gold text-base font-bold text-white transition-colors hover:bg-gold-dark"
               >
                 {home.heroButtonLabel}
               </Link>

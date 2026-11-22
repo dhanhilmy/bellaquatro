@@ -56,7 +56,7 @@ export default async function ProductPage({params}: {params: Params}) {
       <article className="min-w-0 flex-1">
         <header className="flex items-center gap-7 max-md:gap-4">
           <h1 className="title-gold">{title}</h1>
-          <div className="bar-fade h-[79px] flex-1 rounded-[3px] max-xl:min-w-12 max-md:h-12" />
+          <div className="bar-fade h-[79px] flex-1 rounded-base max-xl:min-w-12 max-md:h-12" />
         </header>
         <nav className="mt-3 text-sm text-muted" aria-label="Breadcrumb">
           <Link href="/products/" className="hover:text-gold">
@@ -80,7 +80,7 @@ export default async function ProductPage({params}: {params: Params}) {
                   <h2 className="shrink-0 text-sm font-bold">Product Overview</h2>
                   <span className="h-0.5 flex-1 bg-gold" />
                 </div>
-                <dl className="mt-5 grid grid-cols-2 overflow-hidden rounded-[3px] border-2 border-mist">
+                <dl className="mt-5 grid grid-cols-2 overflow-hidden rounded-base border-2 border-mist">
                   {specs.map(([k, label]) => (
                     <div key={k} className="border-mist px-3 py-5 text-center text-sm odd:border-r-2 [&:not(:nth-last-child(-n+2))]:border-b-2">
                       <dt className="font-bold">{label}</dt>
@@ -92,7 +92,7 @@ export default async function ProductPage({params}: {params: Params}) {
                   href={order('product')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-outline-gold mt-4 h-[60px] w-full rounded-[3px] text-sm"
+                  className="btn-outline-gold mt-4 h-[60px] w-full rounded-base text-sm"
                 >
                   Buy Product Only
                 </a>
@@ -100,7 +100,7 @@ export default async function ProductPage({params}: {params: Params}) {
                   href={order('install')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-gold-gradient mt-3.5 flex h-[60px] w-full items-center justify-center rounded-[3px] text-sm font-bold text-white hover:brightness-105"
+                  className="bg-gold-gradient mt-3.5 flex h-[60px] w-full items-center justify-center rounded-base text-sm font-bold text-white hover:brightness-105"
                 >
                   Buy Product + Installation
                 </a>
@@ -122,7 +122,7 @@ export default async function ProductPage({params}: {params: Params}) {
                 <li key={p.slug}>
                   <Link
                     href={`/projects/${p.slug}/`}
-                    className="inline-flex min-h-11 items-center gap-2 rounded-[3px] border-2 border-gold px-5 py-2 text-sm font-bold text-gold hover:bg-gold hover:text-white"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-base border-2 border-gold px-5 py-2 text-sm font-bold text-gold hover:bg-gold hover:text-white"
                   >
                     {p.name} <span className="font-normal opacity-80">· {p.location}</span>
                   </Link>

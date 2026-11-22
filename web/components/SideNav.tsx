@@ -62,14 +62,14 @@ export default function SideNav({kind, groups}: Props) {
   const sub = (active: boolean) => `block text-lg ${active ? 'font-bold text-gold' : 'text-white hover:text-gold'}`
 
   return (
-    <aside className="relative w-[477px] shrink-0 self-start overflow-hidden rounded-t-md bg-olive max-xl:w-[340px] max-lg:w-full max-lg:self-stretch">
+    <aside className="relative w-[477px] shrink-0 self-start overflow-hidden rounded-t-base bg-olive max-xl:w-[340px] max-lg:w-full max-lg:self-stretch">
       <div className="flex h-[83px] bg-mist max-md:h-14">
-        <div className="flex w-[239px] max-xl:w-[170px] items-center justify-center rounded-tl-md bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase">
+        <div className="flex w-[239px] max-xl:w-[170px] items-center justify-center rounded-tl-base bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase">
           {kind}
         </div>
       </div>
       <div className="relative px-16 pt-11 pb-14 max-xl:px-9 max-lg:py-6 max-md:px-5">
-        <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-[3px] bg-white max-xl:w-full" role="search">
+        <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-base bg-white max-xl:w-full" role="search">
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}

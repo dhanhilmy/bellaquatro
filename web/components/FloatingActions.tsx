@@ -25,7 +25,7 @@ export default function FloatingActions({waHref}: {waHref: string}) {
         type="button"
         aria-label="Back to top"
         onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})}
-        className={`grid size-[72px] place-items-center bg-gold max-md:size-12 text-white shadow-lg transition-all hover:bg-gold-dark ${
+        className={`grid size-[72px] place-items-center rounded-base bg-gold max-md:size-12 text-white shadow-lg transition-all hover:bg-gold-dark ${
           show ? 'opacity-100' : 'pointer-events-none translate-y-2 opacity-0'
         }`}
       >

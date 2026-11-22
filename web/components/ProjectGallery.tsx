@@ -19,7 +19,7 @@ export default function ProjectGallery({
       {/* Below 1280px the side column (project types + thumbnails) moves under the photo.
           On phones the stats panel also moves under the photo. */}
       <div className="grid grid-cols-[1fr_122px] gap-4 max-xl:grid-cols-1 max-xl:gap-6">
-        <div className="grid h-[474px] grid-cols-[265px_1fr] overflow-hidden rounded-[3px] max-xl:grid-cols-[240px_1fr] max-lg:h-[420px] max-md:h-auto max-md:grid-cols-1">
+        <div className="grid h-[474px] grid-cols-[265px_1fr] overflow-hidden rounded-base max-xl:grid-cols-[240px_1fr] max-lg:h-[420px] max-md:h-auto max-md:grid-cols-1">
           {panel}
           <button onClick={() => lb.open(0)} className="block overflow-hidden max-md:order-first max-md:h-[260px]" aria-label="Open photo gallery">
             <Picture img={images[0]} w={900} ratio={474 / 701} priority className="size-full" />
@@ -29,7 +29,7 @@ export default function ProjectGallery({
           <p className="text-center text-sm font-bold max-xl:text-left">Project Type</p>
           <div className="mt-4 space-y-3.5 max-xl:flex max-xl:flex-wrap max-xl:gap-3 max-xl:space-y-0">
             {types?.map((t) => (
-              <span key={t} className="flex h-[45px] items-center justify-center rounded-[3px] border-2 border-gold text-sm font-bold text-gold max-xl:px-6">
+              <span key={t} className="flex h-[45px] items-center justify-center rounded-base border-2 border-gold text-sm font-bold text-gold max-xl:px-6">
                 {t}
               </span>
             ))}

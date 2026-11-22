@@ -10,7 +10,7 @@ export default function ProductCard({product, size = 'lg'}: {product: P; size?: 
   return (
     <Link
       href={productHref(product)}
-      className={`group relative block overflow-hidden rounded-[3px] ${sm ? 'h-[172px] w-[138px]' : 'aspect-[260/320]'}`}
+      className={`group relative block overflow-hidden rounded-base ${sm ? 'h-[172px] w-[138px]' : 'aspect-[260/320]'}`}
     >
       <Picture
         img={product.image}
@@ -20,7 +20,7 @@ export default function ProductCard({product, size = 'lg'}: {product: P; size?: 
       />
       <div className="card-shade absolute inset-0" />
       {product.isNew && !sm && (
-        <span className="absolute top-[22px] right-0 rounded-l-[3px] bg-gold px-3.5 py-2 text-xs max-md:top-3 max-md:px-2.5 max-md:py-1.5 font-bold text-white">
+        <span className="absolute top-[22px] right-0 rounded-l-base bg-gold px-3.5 py-2 text-xs max-md:top-3 max-md:px-2.5 max-md:py-1.5 font-bold text-white">
           new
         </span>
       )}

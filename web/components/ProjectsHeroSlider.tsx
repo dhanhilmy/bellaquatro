@@ -16,7 +16,7 @@ export default function ProjectsHeroSlider({projects}: {projects: Project[]}) {
     <section className="relative pb-[60px] max-md:pb-8" onMouseEnter={pause} onMouseLeave={resume}>
       <div className="bg-gold-gradient absolute inset-x-0 top-[250px] bottom-0 max-md:top-1/2" />
       <div className="wrap relative">
-        <Link href={projectHref(p.slug)} className="relative block h-[500px] overflow-hidden rounded-[3px] max-lg:h-[420px] max-md:h-[460px]" aria-label={p.name}>
+        <Link href={projectHref(p.slug)} className="relative block h-[500px] overflow-hidden rounded-base max-lg:h-[420px] max-md:h-[460px]" aria-label={p.name}>
           <Picture key={`img-${p.slug}`} img={p.gallery[0]} w={1700} ratio={500 / 1640} priority className="animate-fade size-full" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent max-md:bg-gradient-to-t max-md:from-black/75 max-md:via-black/30" />
           <span className="absolute top-[44px] right-[45px] max-md:top-4 max-md:right-4">

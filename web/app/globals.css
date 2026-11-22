@@ -11,6 +11,8 @@
   --color-muted: #707070;
   --color-mist: #e5e5e5;
   --color-line: #e5e5e5;
+  /* designer's revision: buttons, cards and pictures have 5px corners (rounded-base) */
+  --radius-base: 5px;
   --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --animate-marquee: marquee 40s linear infinite;
   --animate-fade: fade 0.5s ease both;
@@ -155,6 +157,7 @@ html {
   align-items: center;
   justify-content: center;
   border: 2px solid var(--color-gold);
+  border-radius: var(--radius-base);
   color: var(--color-gold);
   font-weight: 700;
   transition: background-color 0.2s, color 0.2s;
