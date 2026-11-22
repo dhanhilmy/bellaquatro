@@ -54,9 +54,9 @@ export default async function ProductPage({params}: {params: Params}) {
   return (
     <CatalogLayout kind="products" groups={productGroups(categories)}>
       <article className="min-w-0 flex-1">
-        <header className="flex items-center gap-7">
-          <h1 className="title-gold shrink-0">{title}</h1>
-          <div className="bar-fade h-[79px] flex-1 rounded-[3px]" />
+        <header className="flex items-center gap-7 max-md:gap-4">
+          <h1 className="title-gold shrink-0 max-xl:shrink">{title}</h1>
+          <div className="bar-fade h-[79px] flex-1 rounded-[3px] max-xl:min-w-12 max-md:h-12" />
         </header>
         <nav className="mt-3 text-sm text-muted" aria-label="Breadcrumb">
           <Link href="/products/" className="hover:text-gold">
@@ -73,7 +73,7 @@ export default async function ProductPage({params}: {params: Params}) {
           <ProductGallery
             images={product.gallery}
             isNew={product.isNew}
-            below={<RichText value={product.description} className="mt-12 max-w-[780px] text-lg leading-[1.75] text-ink/90" />}
+            below={<RichText value={product.description} className="mt-12 max-w-[780px] text-lg leading-[1.75] text-ink/90 max-xl:mt-10 max-md:text-base" />}
             aside={
               <>
                 <div className="mt-6 flex items-center gap-4">
@@ -122,7 +122,7 @@ export default async function ProductPage({params}: {params: Params}) {
                 <li key={p.slug}>
                   <Link
                     href={`/projects/${p.slug}/`}
-                    className="inline-flex h-11 items-center gap-2 rounded-[3px] border-2 border-gold px-5 text-sm font-bold text-gold hover:bg-gold hover:text-white"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-[3px] border-2 border-gold px-5 py-2 text-sm font-bold text-gold hover:bg-gold hover:text-white"
                   >
                     {p.name} <span className="font-normal opacity-80">· {p.location}</span>
                   </Link>

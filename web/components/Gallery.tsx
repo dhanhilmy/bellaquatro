@@ -36,11 +36,11 @@ export function Lightbox({images, state}: {images: Img[]; state: ReturnType<type
       aria-label="Image gallery"
       onClick={state.close}
     >
-      <button className="absolute top-6 right-8 text-white hover:text-gold" aria-label="Close" onClick={state.close}>
+      <button className="absolute top-6 right-8 text-white hover:text-gold max-md:top-4 max-md:right-4" aria-label="Close" onClick={state.close}>
         <CloseIcon className="size-9" />
       </button>
       <button
-        className="absolute left-8 grid size-14 place-items-center rounded-full border-2 border-white text-white hover:border-gold hover:text-gold"
+        className="absolute left-8 grid size-14 place-items-center max-md:bottom-6 max-md:left-[calc(50%-64px)] max-md:size-12 rounded-full border-2 border-white text-white hover:border-gold hover:text-gold"
         aria-label="Previous image"
         onClick={(e) => {
           e.stopPropagation()
@@ -49,15 +49,15 @@ export function Lightbox({images, state}: {images: Img[]; state: ReturnType<type
       >
         <ChevronIcon dir="left" className="size-7" />
       </button>
-      <figure className="flex max-h-[86vh] max-w-[78vw] flex-col items-center" onClick={(e) => e.stopPropagation()}>
-        <Picture key={img.url} img={img} w={1800} priority className="animate-fade max-h-[80vh] min-h-[40vh] w-auto max-w-full object-contain" />
+      <figure className="flex max-h-[86vh] max-w-[78vw] flex-col items-center max-md:max-w-full max-md:px-4" onClick={(e) => e.stopPropagation()}>
+        <Picture key={img.url} img={img} w={1800} priority className="animate-fade max-h-[80vh] min-h-[40vh] w-auto max-w-full object-contain max-md:max-h-[70vh] max-md:min-h-0" />
         <figcaption className="mt-4 text-sm text-white/80">
           {state.index + 1} / {images.length}
           {img.alt ? ` · ${img.alt}` : ''}
         </figcaption>
       </figure>
       <button
-        className="absolute right-8 grid size-14 place-items-center rounded-full border-2 border-white text-white hover:border-gold hover:text-gold"
+        className="absolute right-8 grid size-14 place-items-center max-md:right-[calc(50%-64px)] max-md:bottom-6 max-md:size-12 rounded-full border-2 border-white text-white hover:border-gold hover:text-gold"
         aria-label="Next image"
         onClick={(e) => {
           e.stopPropagation()

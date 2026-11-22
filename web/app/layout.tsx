@@ -24,7 +24,7 @@ export default async function RootLayout({children}: {children: React.ReactNode}
     <html lang="en">
       <body className="overflow-x-clip">
         <Header siteName={settings.siteName} />
-        <main>{children}</main>
+        <main className="overflow-x-clip">{children}</main>
         <Footer settings={settings} />
         <FloatingActions waHref={waLink(settings.whatsappNumber, settings.whatsappGeneral)} />
       </body>
