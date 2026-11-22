@@ -38,17 +38,17 @@ export default function Footer({settings: s}: {settings: Settings}) {
   ]
   return (
     <footer className="bg-olive text-white">
-      <div className="wrap pt-12">
-        <div className="grid grid-cols-[552px_auto_1fr] items-start max-xl:grid-cols-[auto_1fr] max-xl:gap-y-12 max-lg:grid-cols-1 max-md:gap-y-10">
-          <div className="pt-10 max-xl:col-span-2 max-xl:pt-4 max-lg:col-span-1">
+      <div className="wrap py-12 max-md:pb-6">
+        <div className="grid-12 items-start max-xl:gap-y-12 max-md:gap-y-10">
+          <div className="col-span-4 pt-10 max-xl:col-span-full max-xl:pt-4">
             <Logo name={s.siteName} className="text-[56px] leading-none max-md:text-[40px]" />
             <p className="mt-2 pl-12 text-xl text-gold max-md:pl-8 max-md:text-lg">{s.tagline}</p>
           </div>
-          <div className="flex gap-9 max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6 max-sm:gap-y-8">
+          <div className="col-span-5 flex gap-9 max-lg:col-span-full max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6 max-sm:gap-y-8">
             {COLS.map((c) => (
               <div key={c.title} className="min-w-[102px]">
                 <h3 className="text-xl font-bold">{c.title}</h3>
-                <ul className="mt-6 space-y-[22px] text-xl max-md:mt-4 max-md:space-y-3 max-md:text-lg">
+                <ul className="mt-6 space-y-[22px] text-lg max-md:mt-4 max-md:space-y-3">
                   {c.links.map(([label, href]) => (
                     <li key={href}>
                       <Link href={href} className="hover:text-gold">
@@ -60,14 +60,15 @@ export default function Footer({settings: s}: {settings: Settings}) {
               </div>
             ))}
           </div>
-          <div className="text-right max-lg:text-left">
+          <div className="col-span-3 text-right max-lg:col-span-full max-lg:text-left">
             <h3 className="text-xl font-bold">Visit Our Showroom</h3>
-            <p className="mt-14 text-xl leading-[1.5] whitespace-pre-line max-xl:mt-6 max-md:mt-4 max-md:text-lg">{s.address}</p>
+            <p className="mt-14 text-lg leading-[1.5] whitespace-pre-line max-xl:mt-6 max-md:mt-4">{s.address}</p>
           </div>
         </div>
 
-        <div className="mt-6 flex items-center justify-between border-t-2 border-gold max-xl:mt-10 max-xl:flex-col-reverse max-xl:items-stretch">
-          <div className="flex items-center gap-6 max-xl:mt-6 max-md:flex-col max-md:items-start max-md:gap-4 max-md:pb-6">
+        {/* same gap above the line as the footer's top padding (designer's revision) */}
+        <div className="mt-12 flex items-center justify-between border-t-2 border-gold max-xl:mt-10 max-xl:flex-col-reverse max-xl:items-stretch">
+          <div className="flex items-center gap-6 max-xl:mt-6 max-md:flex-col max-md:items-start max-md:gap-4">
             <p className="bg-gold px-2 py-7 pr-8 text-lg whitespace-nowrap max-md:py-4">
               © {s.copyright || s.siteName} {new Date().getFullYear()}
             </p>

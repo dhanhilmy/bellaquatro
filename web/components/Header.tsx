@@ -35,7 +35,7 @@ export default function Header({siteName}: {siteName: string}) {
         <Link href="/" aria-label={`${siteName} home`}>
           <Logo name={siteName} className="text-[34px] max-md:text-[26px]" />
         </Link>
-        <nav className="flex gap-[4.5rem] text-xl max-xl:gap-12 max-lg:hidden">
+        <nav className="flex gap-[4.5rem] text-lg max-xl:gap-12 max-lg:hidden">
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} aria-current={isActive(n.href) ? 'page' : undefined} className={linkClass(n.href)}>
               {n.label}
