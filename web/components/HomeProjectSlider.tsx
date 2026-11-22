@@ -21,8 +21,8 @@ export default function HomeProjectSlider({projects}: {projects: Project[]}) {
         </span>
       </Link>
       {/* Spans its columns plus the gutter before it, so it touches the photo. */}
-      <div className="relative col-span-5 -ml-[var(--grid-gutter)] max-xl:col-span-3 max-md:col-span-full max-md:ml-0 bg-[linear-gradient(90deg,#b5875a_0%,#c99f72_100%)] pt-[58px] pr-10 pl-[54px] text-white max-lg:pt-10 max-lg:pl-10 max-md:px-6 max-md:pt-8 max-md:pb-24">
-        <div className="absolute inset-y-0 left-full w-[calc(50vw/var(--zoom))] bg-[#c99f72] max-md:hidden" aria-hidden />
+      <div className="relative col-span-5 -ml-[var(--grid-gutter)] max-xl:col-span-3 max-md:col-span-full max-md:ml-0 bg-[linear-gradient(90deg,#c79c6e_0%,#9a6a38_100%)] pt-[58px] pr-10 pl-[54px] text-white max-lg:pt-10 max-lg:pl-10 max-md:px-6 max-md:pt-8 max-md:pb-24">
+        <div className="absolute inset-y-0 left-full w-[calc(50vw/var(--zoom))] bg-[#9a6a38] max-md:hidden" aria-hidden />
         <div key={p.slug} className="animate-fade">
           <Link href={projectHref(p.slug)} className="block max-w-[300px] text-[42px] leading-[1.18] max-lg:text-[34px] max-md:text-[30px] font-bold hover:underline">
             {p.name}

@@ -361,7 +361,7 @@ export const homePage = {
   heroTitle: 'Your Personal\nOasis Await',
   heroImage: img(IMG.hotelNight, 'Hotel facade lit at night'),
   heroButtonLabel: 'Get Started',
-  heroButtonLink: '/products/',
+  heroButtonLink: '#spaces',
   projectsTitle: 'Spaces We’ve Shaped',
   projectsText: 'A curated selection of our work, crafted for spaces where exceptional design meets timeless elegance.',
   partnersTitle: 'Our Valued Partners',

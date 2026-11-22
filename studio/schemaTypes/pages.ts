@@ -27,7 +27,7 @@ export const homePage = defineType({
     defineField({name: 'heroTitle', type: 'string', group: 'hero'}),
     defineField({name: 'heroImage', type: 'imageWithAlt', group: 'hero'}),
     defineField({name: 'heroButtonLabel', type: 'string', group: 'hero'}),
-    defineField({name: 'heroButtonLink', type: 'string', group: 'hero', description: 'e.g. /products/'}),
+    defineField({name: 'heroButtonLink', type: 'string', group: 'hero', description: 'e.g. /products/, or #spaces to scroll down to Spaces We’ve Shaped'}),
     defineField({
       name: 'projectsTitle',
       title: '"Spaces We’ve Shaped" title',

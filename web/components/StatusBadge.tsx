@@ -7,7 +7,7 @@ export default function StatusBadge({status, size = 'md'}: {status: 'ongoing' | 
   return (
     <span
       className={`inline-flex items-center justify-center font-bold text-white uppercase ${cls} ${
-        status === 'ongoing' ? 'bg-gold' : 'bg-black'
+        status === 'ongoing' ? 'bg-gold' : 'bg-olive'
       }`}
     >
       {status}

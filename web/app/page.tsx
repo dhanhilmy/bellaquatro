@@ -67,8 +67,8 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Spaces We've Shaped */}
-      <section className="overflow-x-clip">
+      {/* Spaces We've Shaped. The hero button can link here with "#spaces"; scroll-mt keeps the title below the sticky header. */}
+      <section id="spaces" className="scroll-mt-28 overflow-x-clip max-lg:scroll-mt-20 max-md:scroll-mt-16">
         <div className="wrap grid-12 items-center pt-[42px] pb-10 max-xl:gap-y-6 max-xl:pt-12">
           <h2 className="title-gold col-span-5 text-[56px] max-xl:col-span-full max-lg:text-5xl max-md:text-4xl">{home.projectsTitle}</h2>
           <p className="col-span-4 text-[22px] leading-[1.45] max-xl:col-span-full max-xl:max-w-[560px] max-md:text-lg">{home.projectsText}</p>
