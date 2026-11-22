@@ -7,7 +7,7 @@ import {structure} from './structure'
 export default defineConfig({
   name: 'default',
   title: 'Bellaquatro',
-  projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'REPLACE_ME',
+  projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'w6gdd0ds',
   dataset: process.env.SANITY_STUDIO_DATASET || 'production',
   plugins: [structureTool({structure}), visionTool()],
   schema: {

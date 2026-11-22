@@ -2,7 +2,7 @@ import {defineCliConfig} from 'sanity/cli'
 
 export default defineCliConfig({
   api: {
-    projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'REPLACE_ME',
+    projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'w6gdd0ds',
     dataset: process.env.SANITY_STUDIO_DATASET || 'production',
   },
   studioHost: process.env.SANITY_STUDIO_HOST || 'bellaquatro',
