@@ -2,6 +2,8 @@ import type {PortableTextBlock} from '@portabletext/react'
 
 export type Img = {url: string; alt?: string}
 
+export type Seo = {title?: string; description?: string; image?: Img}
+
 export type Settings = {
   siteName: string
   tagline?: string
@@ -18,7 +20,7 @@ export type Settings = {
   mapsUrl: string
   mapsEmbedUrl?: string
   footerNote: string
-  seo?: {title?: string; description?: string}
+  seo?: Seo
 }
 
 export type Category = {slug: string; name: string; description?: string; coverImage?: Img; order: number}
@@ -79,9 +81,10 @@ export type HomePage = {
   whatsNewText?: string
   designersPickTitle?: string
   designersPickText?: string
+  seo?: Seo
 }
 
-export type ProjectsPage = {title?: string; text?: string}
+export type ProjectsPage = {title?: string; text?: string; seo?: Seo}
 
 export type AboutPage = {
   heroTitle?: string
@@ -95,8 +98,9 @@ export type AboutPage = {
   serviceTitle?: string
   serviceText?: string
   services: {title: string; text: string; image?: Img}[]
+  seo?: Seo
 }
 
-export type ContactPage = {mapTitle?: string; title?: string; intro?: string; image?: Img; successMessage?: string}
+export type ContactPage = {mapTitle?: string; title?: string; intro?: string; image?: Img; successMessage?: string; seo?: Seo}
 
 export type Partner = {name: string; url?: string; logo: Img}

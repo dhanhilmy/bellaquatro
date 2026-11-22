@@ -5,9 +5,10 @@
 const list = (expr: string) => `coalesce(${expr}, [])[defined(@)]`
 const refs = (expr: string) => `coalesce(${expr}, [])[defined(slug)]`
 const img = `{"url": asset->url, alt}`
+const seo = `"seo": seo{title, description, "image": image${img}}`
 const card = `{"slug": slug.current, name, typeLabel, "category": category->{"slug": slug.current, name}, "image": gallery[0]${img}, isNew, order}`
 
-export const settingsQuery = `*[_id == "siteSettings"][0]{"siteName": coalesce(siteName, "Bellaquatro"), tagline, ctaTitle, ctaButton, copyright, "whatsappNumber": coalesce(whatsappNumber, ""), whatsappTemplate, whatsappGeneral, address, "openingHours": ${list("openingHours[]{days, time}")}, email, instagram, mapsUrl, mapsEmbedUrl, footerNote, seo}`
+export const settingsQuery = `*[_id == "siteSettings"][0]{"siteName": coalesce(siteName, "Bellaquatro"), tagline, ctaTitle, ctaButton, copyright, "whatsappNumber": coalesce(whatsappNumber, ""), whatsappTemplate, whatsappGeneral, address, "openingHours": ${list("openingHours[]{days, time}")}, email, instagram, mapsUrl, mapsEmbedUrl, footerNote, ${seo}}`
 
 export const categoriesQuery = `*[_type == "category"] | order(order asc){"slug": slug.current, name, description, "coverImage": coverImage${img}, order}`
 
@@ -33,10 +34,10 @@ export const projectsQuery = `*[_type == "project"] | order(date desc){
 
 export const partnersQuery = `*[_type == "partner"] | order(order asc){name, url, "logo": logo${img}}`
 
-export const homePageQuery = `*[_id == "homePage"][0]{..., "heroImage": heroImage${img}}`
+export const homePageQuery = `*[_id == "homePage"][0]{..., "heroImage": heroImage${img}, ${seo}}`
 
-export const projectsPageQuery = `*[_id == "projectsPage"][0]{title, text}`
+export const projectsPageQuery = `*[_id == "projectsPage"][0]{title, text, ${seo}}`
 
-export const aboutPageQuery = `*[_id == "aboutPage"][0]{..., "heroImage": heroImage${img}, "featureImage": featureImage${img}, "stats": ${list('stats')}, "reasons": ${list('reasons')}, "services": ${list(`services[]{title, text, "image": image${img}}`)}}`
+export const aboutPageQuery = `*[_id == "aboutPage"][0]{..., "heroImage": heroImage${img}, "featureImage": featureImage${img}, "stats": ${list('stats')}, "reasons": ${list('reasons')}, "services": ${list(`services[]{title, text, "image": image${img}}`)}, ${seo}}`
 
-export const contactPageQuery = `*[_id == "contactPage"][0]{..., "image": image${img}}`
+export const contactPageQuery = `*[_id == "contactPage"][0]{..., "image": image${img}, ${seo}}`

@@ -22,7 +22,8 @@ export async function generateMetadata({params}: {params: Params}): Promise<Meta
   if (!p) return {}
   return {
     title: p.name,
-    description: `${p.projectTypes?.join(', ')} project in ${p.location.name}`,
+    // e.g. "Hotel, Restaurant project in Bali", or "Project in Bali" when no types are set
+    description: p.projectTypes?.length ? `${p.projectTypes.join(', ')} project in ${p.location.name}` : `Project in ${p.location.name}`,
     openGraph: {images: p.gallery[0] ? [imgSrc(p.gallery[0], {w: 1200, h: 630})] : []},
   }
 }

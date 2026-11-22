@@ -6,6 +6,19 @@ import {productTitle} from '@/components/ProductCard'
 import {getHomePage, getPartners, getProductCards, getProducts, getProjects, toCard} from '@/lib/data'
 import {productHref} from '@/lib/site'
 import type {ProductCard} from '@/lib/types'
+import type {Metadata} from 'next'
+import {imgSrc} from '@/lib/image'
+
+// Home keeps the site-wide title from layout.tsx unless the Home page's SEO group says otherwise.
+export async function generateMetadata(): Promise<Metadata> {
+  const {seo} = await getHomePage()
+  const image = imgSrc(seo?.image, {w: 1200, h: 630})
+  return {
+    ...(seo?.title && {title: {absolute: seo.title}}),
+    ...(seo?.description && {description: seo.description}),
+    ...(image && {openGraph: {images: [image]}}),
+  }
+}
 
 const seeAll = 'btn-outline-gold h-20 w-[276px] text-lg max-md:h-14 max-md:w-[220px] max-md:text-base'
 

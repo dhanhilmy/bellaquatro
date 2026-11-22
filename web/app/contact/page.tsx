@@ -4,8 +4,12 @@ import Picture from '@/components/Picture'
 import {CalendarIcon, PinSolidIcon} from '@/components/Icons'
 import {getContactPage, getSettings} from '@/lib/data'
 import {waLink} from '@/lib/whatsapp'
+import {pageMetadata} from '@/lib/seo'
 
-export const metadata: Metadata = {title: 'Contact'}
+export async function generateMetadata(): Promise<Metadata> {
+  const c = await getContactPage()
+  return pageMetadata(c.seo, {title: 'Contact', description: c.intro})
+}
 
 export default async function ContactPage() {
   const [c, s] = await Promise.all([getContactPage(), getSettings()])

@@ -3,8 +3,12 @@ import Link from 'next/link'
 import CtaBanner from '@/components/CtaBanner'
 import Picture from '@/components/Picture'
 import {getAboutPage, getSettings} from '@/lib/data'
+import {pageMetadata} from '@/lib/seo'
 
-export const metadata: Metadata = {title: 'About'}
+export async function generateMetadata(): Promise<Metadata> {
+  const a = await getAboutPage()
+  return pageMetadata(a.seo, {title: 'About', description: a.heroText})
+}
 
 export default async function AboutPage() {
   const [a, settings] = await Promise.all([getAboutPage(), getSettings()])
