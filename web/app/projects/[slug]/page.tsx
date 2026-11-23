@@ -78,7 +78,7 @@ export default async function ProjectPage({params}: {params: Params}) {
           <div className="mt-9 max-md:mt-6">
             <ProjectGallery images={project.gallery} panel={panel} types={project.projectTypes} />
           </div>
-          <RichText value={project.description} className="mt-12 max-w-[960px] text-lg leading-[1.75] text-ink/90 max-xl:mt-10 max-md:text-base" />
+          <RichText value={project.description} className="mt-12 max-w-[960px] text-base leading-[1.75] text-ink/90 max-xl:mt-10" />
           <UsingStrip title="What We’re Using" products={project.productsUsed} />
         </article>
       </CatalogLayout>

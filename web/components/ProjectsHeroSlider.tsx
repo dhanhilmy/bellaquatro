@@ -25,8 +25,8 @@ export default function ProjectsHeroSlider({projects}: {projects: Project[]}) {
           <div key={`text-${p.slug}`} className="animate-fade absolute top-[88px] left-[139px] text-white max-xl:left-16 max-lg:top-14 max-lg:left-10 max-md:top-auto max-md:right-5 max-md:bottom-6 max-md:left-5">
             <h2 className="max-w-[420px] text-[54px] leading-[1.1] font-bold max-lg:text-[42px] max-md:text-[30px]">{p.name}</h2>
             <p className="mt-14 text-lg font-bold max-lg:mt-8 max-md:mt-4 max-md:text-base">Product Featured</p>
-            <p className="mt-1 max-w-[360px] text-lg leading-snug max-md:text-sm">{p.productsUsed.map(productTitle).join(', ')}</p>
-            <p className="mt-6 text-lg max-md:mt-3 max-md:text-sm">
+            <p className="mt-1 max-w-[360px] text-base leading-snug max-md:text-sm">{p.productsUsed.map(productTitle).join(', ')}</p>
+            <p className="mt-6 text-base max-md:mt-3 max-md:text-sm">
               {formatDate(p.date)} <span className="mx-1">|</span> {p.location.name}
             </p>
           </div>

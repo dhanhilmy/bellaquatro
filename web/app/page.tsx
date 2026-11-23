@@ -62,7 +62,7 @@ export default async function Home() {
       <section id="spaces" className="scroll-mt-28 overflow-x-clip max-lg:scroll-mt-20 max-md:scroll-mt-16">
         <div className="wrap grid-12 items-center pt-[42px] pb-10 max-xl:gap-y-6 max-xl:pt-12">
           <h2 className="title-gold col-span-5 text-[56px] max-xl:col-span-full max-lg:text-5xl max-md:text-4xl">{home.projectsTitle}</h2>
-          <p className="col-span-4 text-[22px] leading-[1.45] max-xl:col-span-full max-xl:max-w-[560px] max-md:text-lg">{home.projectsText}</p>
+          <p className="col-span-4 text-lg leading-[1.6] max-xl:col-span-full max-xl:max-w-[560px]">{home.projectsText}</p>
           <Link href="/projects/" className={`${seeAll} col-span-3 justify-self-end max-xl:col-span-full max-xl:justify-self-start`}>
             see all here
           </Link>
@@ -85,7 +85,7 @@ export default async function Home() {
           ))}
           <div className="col-span-4 max-xl:order-first max-xl:col-span-full">
             <h2 className="title-gold">{home.whatsNewTitle}</h2>
-            <p className="mt-14 text-[22px] leading-[1.45] max-lg:mt-6 max-md:text-lg">{home.whatsNewText}</p>
+            <p className="mt-14 text-lg leading-[1.6] max-lg:mt-6">{home.whatsNewText}</p>
             <Link href="/products/new/" className={`${seeAll} mt-14 max-lg:mt-8`}>
               see all here
             </Link>
@@ -99,7 +99,7 @@ export default async function Home() {
         <div className="grid-12 items-start gap-y-[var(--grid-gutter)]">
           <div className="col-span-4 max-xl:col-span-full">
             <h2 className="title-gold">{home.designersPickTitle}</h2>
-            <p className="mt-[72px] text-[22px] leading-[1.45] max-lg:mt-6 max-md:text-lg">{home.designersPickText}</p>
+            <p className="mt-[72px] text-lg leading-[1.6] max-lg:mt-6">{home.designersPickText}</p>
             <Link href="/products/" className={`${seeAll} mt-14 max-lg:mt-8`}>
               see all here
             </Link>

@@ -19,10 +19,10 @@ export function pageList(page: number, pages: number): (number | '…')[] {
   return out
 }
 
-// No frame in the design: styled like the slider arrows and the gold buttons (5px corners).
+// No frame in the design: round buttons like the search, filter and sort icons in the listing bar.
 export default function Pagination({page, pages, onChange}: {page: number; pages: number; onChange: (n: number) => void}) {
   if (pages < 2) return null
-  const box = 'grid size-11 place-items-center rounded-base border-2 text-base font-bold transition-colors max-md:size-10'
+  const box = 'grid size-[38px] place-items-center rounded-full border-2 text-base font-bold transition-colors max-md:size-10'
   const idle = 'border-gold text-gold hover:bg-gold hover:text-white'
   const arrow = `${box} ${idle} disabled:pointer-events-none disabled:opacity-30`
   return (

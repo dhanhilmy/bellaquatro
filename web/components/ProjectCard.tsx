@@ -19,7 +19,7 @@ export default function ProjectCard({project: p}: {project: Project}) {
         <StatusBadge status={p.status} size="sm" />
       </span>
       <div className="absolute right-5 bottom-5 left-6 text-white max-md:right-3 max-md:bottom-3 max-md:left-4">
-        <h3 className="text-[15px] leading-tight font-bold">{p.name}</h3>
+        <h3 className="text-lg leading-tight font-bold max-md:text-[15px]">{p.name}</h3>
         <p className="mt-2 flex items-center gap-2 text-[9px]">
           <CalendarIcon className="size-2.5" /> {formatDate(p.date)}
         </p>

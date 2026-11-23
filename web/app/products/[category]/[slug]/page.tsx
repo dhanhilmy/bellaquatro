@@ -74,7 +74,7 @@ export default async function ProductPage({params}: {params: Params}) {
           <ProductGallery
             images={product.gallery}
             isNew={product.isNew}
-            below={<RichText value={product.description} className="mt-12 max-w-[780px] text-lg leading-[1.75] text-ink/90 max-xl:mt-10 max-md:text-base" />}
+            below={<RichText value={product.description} className="mt-12 max-w-[780px] text-base leading-[1.75] text-ink/90 max-xl:mt-10" />}
             aside={
               <>
                 <div className="mt-6 flex items-center gap-4">

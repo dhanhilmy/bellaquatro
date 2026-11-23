@@ -85,7 +85,7 @@ export default function ProjectCatalog({projects, locations}: {projects: Project
           <Pagination page={current} pages={pages} onChange={goTo} />
         </>
       ) : (
-        <p className="mt-16 text-center text-lg text-muted">No projects match your search.</p>
+        <p className="mt-16 text-center text-base text-muted">No projects match your search.</p>
       )}
     </div>
   )

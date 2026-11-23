@@ -89,7 +89,7 @@ export default function ListingBar(props: Props) {
       <div
         className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-base px-8 max-md:gap-2 max-md:px-4"
       >
-        <h2 className="truncate text-2xl font-bold text-ink max-md:text-lg">{props.title}</h2>
+        <h2 className="truncate text-lg font-bold text-ink">{props.title}</h2>
         <span className="shrink-0 text-sm text-muted">({props.count})</span>
         {props.query && (
           <button

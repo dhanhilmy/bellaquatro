@@ -20,11 +20,12 @@ export default function HomeProjectSlider({projects}: {projects: Project[]}) {
           <StatusBadge status={p.status} size="lg" />
         </span>
       </Link>
-      {/* Spans its columns plus the gutter before it, so it touches the photo. */}
-      <div className="relative col-span-5 -ml-[var(--grid-gutter)] max-xl:col-span-3 max-md:col-span-full max-md:ml-0 bg-[linear-gradient(90deg,#c79c6e_0%,#9a6a38_100%)] pt-[58px] pr-10 pl-[54px] text-white max-lg:pt-10 max-lg:pl-10 max-md:px-6 max-md:pt-8 max-md:pb-24">
-        <div className="absolute inset-y-0 left-full w-[calc(50vw/var(--zoom))] bg-[#9a6a38] max-md:hidden" aria-hidden />
+      {/* Spans its columns plus the gutter before it, so it touches the photo. Dark to light, so the white
+          text sits on the dark end (designer's revision). */}
+      <div className="relative col-span-5 -ml-[var(--grid-gutter)] max-xl:col-span-3 max-md:col-span-full max-md:ml-0 bg-[linear-gradient(90deg,#9a6a38_0%,#c79c6e_100%)] pt-[58px] pr-10 pl-[54px] text-white max-lg:pt-10 max-lg:pl-10 max-md:px-6 max-md:pt-8 max-md:pb-24">
+        <div className="absolute inset-y-0 left-full w-[calc(50vw/var(--zoom))] bg-[#c79c6e] max-md:hidden" aria-hidden />
         <div key={p.slug} className="animate-fade">
-          <Link href={projectHref(p.slug)} className="block max-w-[300px] text-[42px] leading-[1.18] max-lg:text-[34px] max-md:text-[30px] font-bold hover:underline">
+          <Link href={projectHref(p.slug)} className="block max-w-[300px] text-[28px] leading-tight font-bold hover:underline max-md:text-2xl">
             {p.name}
           </Link>
           <p className="mt-10 text-lg font-bold max-lg:mt-6">Product Featured</p>

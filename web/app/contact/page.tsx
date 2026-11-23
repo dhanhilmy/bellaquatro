@@ -33,11 +33,11 @@ export default async function ContactPage() {
           <h1 className="pl-[62px] text-[38px] font-bold text-gold max-md:pl-0 max-md:text-[30px]">{c.mapTitle}</h1>
           <div className="mt-9 flex gap-11 max-md:mt-6 max-md:gap-5">
             <PinSolidIcon className="mt-8 size-4 shrink-0" />
-            <p className="text-lg leading-[1.65] whitespace-pre-line max-md:text-base">{s.address}</p>
+            <p className="text-base leading-[1.65] whitespace-pre-line">{s.address}</p>
           </div>
           <div className="mt-9 flex gap-11 max-md:mt-6 max-md:gap-5">
             <CalendarIcon className="mt-1.5 size-4 shrink-0" />
-            <dl className="grid grid-cols-[auto_auto] gap-x-10 gap-y-1 text-lg leading-[1.65] max-md:gap-x-5 max-md:text-base">
+            <dl className="grid grid-cols-[auto_auto] gap-x-10 gap-y-1 text-base leading-[1.65] max-md:gap-x-5">
               {s.openingHours.map((h) => (
                 <div key={h.days} className="contents">
                   <dt>{h.days}</dt>
@@ -63,7 +63,7 @@ export default async function ContactPage() {
         <div className="wrap grid-12 gap-y-12 py-[100px] max-md:py-12">
           <div className="col-span-4 col-start-2 max-xl:col-span-3 max-xl:col-start-1 max-lg:col-span-full">
             <h2 className="title-gold text-[52px] max-lg:text-5xl max-md:text-4xl">{c.title}</h2>
-            <p className="mt-14 text-lg leading-[1.75] max-xl:mt-6 max-md:text-base">{c.intro}</p>
+            <p className="mt-14 text-base leading-[1.75] max-xl:mt-6">{c.intro}</p>
             <Picture img={c.image} w={600} ratio={545 / 536} className="mt-16 aspect-[536/545] w-full rounded-base max-xl:mt-8 max-lg:hidden" />
           </div>
           <div className="col-span-6 col-start-7 max-xl:col-span-5 max-xl:col-start-4 max-lg:col-span-full max-lg:col-start-1">

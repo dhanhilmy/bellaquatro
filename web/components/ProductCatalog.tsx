@@ -77,7 +77,7 @@ export default function ProductCatalog({
           <Pagination page={current} pages={pages} onChange={goTo} />
         </>
       ) : (
-        <p className="mt-16 text-center text-lg text-muted">No products match your search.</p>
+        <p className="mt-16 text-center text-base text-muted">No products match your search.</p>
       )}
     </div>
   )
