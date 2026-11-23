@@ -52,8 +52,9 @@ export default async function ProductPage({params}: {params: Params}) {
     buildOrderLink(settings, {product: product.name, type: product.typeLabel, option, url})
 
   return (
-    <CatalogLayout kind="products" groups={productGroups(categories)}>
-      <article className="min-w-0 flex-1">
+    <CatalogLayout grid sidebarSearch kind="products" groups={productGroups(categories)}>
+      {/* columns 3–12 */}
+      <article className="col-span-10 min-w-0 max-xl:col-span-5 max-lg:col-span-full">
         <header className="flex items-center gap-7 max-md:gap-4">
           <h1 className="title-gold">{title}</h1>
           <div className="bar-fade h-[79px] flex-1 rounded-base max-xl:min-w-12 max-md:h-12" />

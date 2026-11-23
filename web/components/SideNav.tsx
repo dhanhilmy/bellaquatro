@@ -11,6 +11,8 @@ type Props = {
   groups: Item[] // categories or locations
   /** Two-column sidebar on the 12-column grid: tighter spacing, and the search lives in the listing bar. */
   compact?: boolean
+  /** Show the search box in the compact sidebar (detail pages). */
+  search?: boolean
 }
 
 function Tt() {
@@ -28,7 +30,7 @@ function Tt() {
   )
 }
 
-export default function SideNav({kind, groups, compact}: Props) {
+export default function SideNav({kind, groups, compact, search}: Props) {
   const pathname = usePathname() || ''
   const params = useSearchParams()
   const router = useRouter()
@@ -97,16 +99,16 @@ export default function SideNav({kind, groups, compact}: Props) {
         </div>
       </div>
       <div className={`relative pt-11 pb-14 max-lg:py-6 max-md:px-5 ${compact ? 'pr-5 pl-11 max-xl:px-9' : 'px-16 max-xl:px-9'}`}>
-        {!compact && (
-        <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-base bg-white max-xl:w-full" role="search">
+        {(!compact || search) && (
+        <form onSubmit={submit} className={`flex h-[45px] overflow-hidden rounded-base bg-white max-xl:w-full ${compact ? 'mb-10 w-full max-lg:mb-0' : 'w-[345px]'}`} role="search">
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="looking for something?"
+            placeholder={compact ? 'Search…' : 'looking for something?'}
             aria-label={`Search ${kind}`}
-            className="min-w-0 flex-1 px-10 text-sm max-md:px-4 max-md:text-base text-ink placeholder:text-muted/70 focus:outline-none"
+            className={`min-w-0 flex-1 text-sm max-md:px-4 max-md:text-base text-ink placeholder:text-muted/70 focus:outline-none ${compact ? 'px-4' : 'px-10'}`}
           />
-          <button type="submit" aria-label="Search" className="grid w-[73px] place-items-center bg-[#d9d9d9] text-white">
+          <button type="submit" aria-label="Search" className={`grid place-items-center bg-[#d9d9d9] text-white ${compact ? 'w-12' : 'w-[73px]'}`}>
             <SearchIcon className="size-4" />
           </button>
         </form>
@@ -117,7 +119,7 @@ export default function SideNav({kind, groups, compact}: Props) {
           onClick={() => setNavOpen((o) => !o)}
           aria-expanded={navOpen}
           aria-controls="catalog-nav"
-          className={`flex w-full items-center justify-between text-lg font-bold text-white lg:hidden ${compact ? '' : 'mt-5'}`}
+          className={`flex w-full items-center justify-between text-lg font-bold text-white lg:hidden ${compact && !search ? '' : 'mt-5'}`}
         >
           Browse {isProducts ? 'categories' : 'locations'}
           <ChevronIcon dir={navOpen ? 'up' : 'down'} className="size-5" />

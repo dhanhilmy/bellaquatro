@@ -12,7 +12,8 @@ export default function ProductGallery({images, isNew, below, aside}: Props) {
     <>
       {/* Below 1280px the two columns collapse into one: photo, thumbnails + specs, then the description.
           `contents` lets the left column's children join the grid so `order` can rearrange them. */}
-      <div className="grid grid-cols-[1fr_260px] gap-4 max-xl:grid-cols-1">
+      {/* photo on 8 of the article's 10 columns, thumbnails and specs on the last 2 (page columns 11–12) */}
+      <div className="grid grid-cols-[1fr_calc((100%-9*var(--grid-gutter))/5+var(--grid-gutter))] gap-[var(--grid-gutter)] max-xl:grid-cols-1 max-xl:gap-4">
         <div className="max-xl:contents">
           <button onClick={() => lb.open(0)} className="relative block w-full overflow-hidden rounded-base max-xl:order-1" aria-label="Open photo gallery">
             <Picture img={images[0]} w={1000} ratio={452 / 812} priority className="aspect-[812/452] w-full" />

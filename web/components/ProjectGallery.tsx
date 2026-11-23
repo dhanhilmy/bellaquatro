@@ -18,8 +18,10 @@ export default function ProjectGallery({
     <>
       {/* Below 1280px the side column (project types + thumbnails) moves under the photo.
           On phones the stats panel also moves under the photo. */}
-      <div className="grid grid-cols-[1fr_122px] gap-4 max-xl:grid-cols-1 max-xl:gap-6">
-        <div className="grid h-[474px] grid-cols-[265px_1fr] overflow-hidden rounded-base max-xl:grid-cols-[240px_1fr] max-lg:h-[420px] max-md:h-auto max-md:grid-cols-1">
+      {/* panel + photo on 9 of the article's 10 columns (page 3–11), types and thumbnails on page column 12 */}
+      <div className="grid grid-cols-[1fr_calc((100%-9*var(--grid-gutter))/10)] gap-[var(--grid-gutter)] max-xl:grid-cols-1 max-xl:gap-6">
+        {/* the stats panel spans two page columns (of the nine here, with their gutter) */}
+        <div className="grid h-[474px] grid-cols-[calc((100%-8*var(--grid-gutter))/9*2+var(--grid-gutter))_1fr] overflow-hidden rounded-base max-xl:grid-cols-[240px_1fr] max-lg:h-[420px] max-md:h-auto max-md:grid-cols-1">
           {panel}
           <button onClick={() => lb.open(0)} className="block overflow-hidden max-md:order-first max-md:h-[260px]" aria-label="Open photo gallery">
             <Picture img={images[0]} w={900} ratio={474 / 701} priority className="size-full" />

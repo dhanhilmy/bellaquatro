@@ -68,8 +68,9 @@ export default async function ProjectPage({params}: {params: Params}) {
 
   return (
     <>
-      <CatalogLayout kind="projects" groups={projectGroups(locations)}>
-        <article className="min-w-0 flex-1">
+      <CatalogLayout grid sidebarSearch kind="projects" groups={projectGroups(locations)}>
+        {/* columns 3–12 */}
+        <article className="col-span-10 min-w-0 max-xl:col-span-5 max-lg:col-span-full">
           <header className="flex items-center gap-12 max-md:gap-4">
             <h1 className="title-gold">{project.name}</h1>
             <div className="bar-fade h-[79px] min-w-[120px] flex-1 rounded-base max-xl:min-w-12 max-md:h-12" />

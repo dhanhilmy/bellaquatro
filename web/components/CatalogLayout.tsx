@@ -5,16 +5,18 @@ type Props = {
   kind: 'products' | 'projects'
   groups: {label: string; href: string}[]
   children: React.ReactNode
-  /** Product and project listings (designer's revision): sidebar on columns 1–2, listing on 3–12, search in the listing bar. */
+  /** Designer's revision: sidebar on columns 1–2, content on 3–12. Listings put search in their bar. */
   grid?: boolean
+  /** Detail pages have no listing bar, so their search stays in the sidebar. */
+  sidebarSearch?: boolean
 }
 
-export default function CatalogLayout({kind, groups, children, grid}: Props) {
+export default function CatalogLayout({kind, groups, children, grid, sidebarSearch}: Props) {
   if (grid)
     return (
       <section className="wrap grid-12 items-start gap-y-8 pt-12 pb-9 max-md:pt-8">
         <Suspense fallback={<div className="col-span-2 max-xl:col-span-3 max-lg:col-span-full" />}>
-          <SideNav kind={kind} groups={groups} compact />
+          <SideNav kind={kind} groups={groups} compact search={sidebarSearch} />
         </Suspense>
         <Suspense fallback={<div className="col-span-10 max-xl:col-span-5 max-lg:col-span-full" />}>{children}</Suspense>
       </section>
