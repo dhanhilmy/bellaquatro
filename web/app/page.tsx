@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Picture from '@/components/Picture'
+import HeroIntro from '@/components/HeroIntro'
 import HomeProjectSlider from '@/components/HomeProjectSlider'
 import PartnerMarquee from '@/components/PartnerMarquee'
 import {productTitle} from '@/components/ProductCard'
@@ -48,24 +49,14 @@ export default async function Home() {
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative h-[clamp(640px,calc(100vh/var(--zoom)-112px),963px)] overflow-hidden max-md:h-[clamp(480px,calc(100svh-64px),640px)]">
-        <Picture img={home.heroImage} w={1920} priority className="absolute inset-0 size-full" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/10 to-transparent" />
-        <div className="wrap grid-12 relative h-full content-center">
-          <div className="col-start-2 col-end-[-1] max-lg:col-span-full">
-            <h1 className="max-w-[420px] text-[60px] leading-[1.1] max-md:max-w-[300px] max-md:text-[40px] font-bold whitespace-pre-line text-white">{home.heroTitle}</h1>
-            {home.heroButtonLabel && (
-              <Link
-                href={home.heroButtonLink || '/products/'}
-                className="mt-7 inline-flex h-[72px] w-[246px] max-md:h-14 max-md:w-[200px] items-center justify-center rounded-base bg-gold text-base font-bold text-white transition-colors hover:bg-gold-dark"
-              >
-                {home.heroButtonLabel}
-              </Link>
-            )}
-          </div>
-        </div>
-      </section>
+      <HeroIntro
+        title={home.heroTitle}
+        image={home.heroImage}
+        video={home.heroVideo}
+        music={home.heroMusic}
+        buttonLabel={home.heroButtonLabel}
+        buttonHref={home.heroButtonLink || '/products/'}
+      />
 
       {/* Spaces We've Shaped. The hero button can link here with "#spaces"; scroll-mt keeps the title below the sticky header. */}
       <section id="spaces" className="scroll-mt-28 overflow-x-clip max-lg:scroll-mt-20 max-md:scroll-mt-16">

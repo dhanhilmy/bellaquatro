@@ -34,7 +34,7 @@ export const projectsQuery = `*[_type == "project"] | order(date desc){
 
 export const partnersQuery = `*[_type == "partner"] | order(order asc){name, url, "logo": logo${img}}`
 
-export const homePageQuery = `*[_id == "homePage"][0]{..., "heroImage": heroImage${img}, ${seo}}`
+export const homePageQuery = `*[_id == "homePage"][0]{..., "heroImage": heroImage${img}, "heroVideo": heroVideo.asset->url, "heroMusic": heroMusic.asset->url, ${seo}}`
 
 export const projectsPageQuery = `*[_id == "projectsPage"][0]{title, text, ${seo}}`
 

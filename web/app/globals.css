@@ -174,3 +174,49 @@ html {
 .prose-site p + p {
   margin-top: 1rem;
 }
+
+/* Home hero intro (designer's revision). Runs once per visit while html[data-intro] is set: see the
+   script in app/layout.tsx and components/HeroIntro.tsx. Without the attribute every element simply
+   rests in its final state. */
+@keyframes intro-curtain {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes intro-push {
+  from { transform: scale(1.12); }
+  to { transform: scale(1); }
+}
+@keyframes intro-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes intro-button {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes intro-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+html[data-intro] .intro-curtain {
+  animation: intro-curtain 1.2s ease-out both;
+}
+html[data-intro] .intro-push {
+  animation: intro-push 5s cubic-bezier(0.2, 0.6, 0.2, 1) both;
+}
+html[data-intro] .intro-line {
+  animation: intro-rise 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(0.5s + var(--i, 0) * 0.2s);
+}
+html[data-intro] .intro-button {
+  animation: intro-button 5s ease-out both;
+}
+html[data-intro] .intro-progress {
+  animation: intro-progress 5s linear both;
+}
+html[data-intro] .intro-skip {
+  display: inline-flex;
+}
+html[data-intro] .intro-after {
+  display: none;
+}

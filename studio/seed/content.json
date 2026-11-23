@@ -3442,6 +3442,8 @@
       "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
       "alt": "Hotel facade lit at night"
     },
+    "heroVideo": "https://assets.mixkit.co/videos/49845/49845-720.mp4",
+    "heroMusic": "https://assets.mixkit.co/music/657/657.mp3",
     "heroButtonLabel": "Get Started",
     "heroButtonLink": "#spaces",
     "projectsTitle": "Spaces We’ve Shaped",

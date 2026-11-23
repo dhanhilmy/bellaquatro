@@ -94,6 +94,7 @@ const asset = (image) =>
     alt: image.alt,
     _sanityAsset: `image@${image.url.startsWith('http') ? `${image.url}?w=2000&q=85&fm=jpg` : image.url}`,
   }
+const fileAsset = (url) => url && {_type: 'file', _sanityAsset: `file@${url}`}
 const withKey = (o) => ({_key: key(), ...o})
 const ref = (id) => ({_type: 'reference', _ref: id})
 const refK = (id) => ({_key: key(), ...ref(id)})
@@ -154,7 +155,7 @@ for (const p of C.partners) {
   })
 }
 const H = C.homePage
-docs.push({_id: 'homePage', _type: 'homePage', ...H, heroImage: asset(H.heroImage)})
+docs.push({_id: 'homePage', _type: 'homePage', ...H, heroImage: asset(H.heroImage), heroVideo: fileAsset(H.heroVideo), heroMusic: fileAsset(H.heroMusic)})
 docs.push({_id: 'projectsPage', _type: 'projectsPage', ...C.projectsPage})
 const A = C.aboutPage
 docs.push({

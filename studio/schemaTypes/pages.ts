@@ -25,7 +25,21 @@ export const homePage = defineType({
   ],
   fields: [
     defineField({name: 'heroTitle', type: 'string', group: 'hero'}),
-    defineField({name: 'heroImage', type: 'imageWithAlt', group: 'hero'}),
+    defineField({name: 'heroImage', type: 'imageWithAlt', group: 'hero', description: 'Shown while the video loads, and instead of it when the visitor prefers reduced motion.'}),
+    defineField({
+      name: 'heroVideo',
+      type: 'file',
+      group: 'hero',
+      options: {accept: 'video/mp4,video/webm'},
+      description: 'Plays silently on a loop behind the title. MP4 without sound, 1920×1080, ideally under 8 MB.',
+    }),
+    defineField({
+      name: 'heroMusic',
+      type: 'file',
+      group: 'hero',
+      options: {accept: 'audio/mpeg,audio/mp4,audio/aac,.m4a,.mp3'},
+      description: 'Optional music for the hero. Visitors turn it on with the sound button; it loads only then. MP3 or M4A, ideally under 3 MB.',
+    }),
     defineField({name: 'heroButtonLabel', type: 'string', group: 'hero'}),
     defineField({name: 'heroButtonLink', type: 'string', group: 'hero', description: 'e.g. /products/, or #spaces to scroll down to Spaces We’ve Shaped'}),
     defineField({

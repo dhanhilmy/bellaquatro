@@ -360,6 +360,10 @@ export const partners = ['Arcadia Studio', 'Linea Hotels', 'Nusa Group', 'Kayu &
 export const homePage = {
   heroTitle: 'Your Personal\nOasis Await',
   heroImage: img(IMG.hotelNight, 'Hotel facade lit at night'),
+  // Mixkit "Aerial view of the glass corporate buildings of a big city" (free license). The live site
+  // uses a silent 12 s 1080p loop of its second half.
+  heroVideo: 'https://assets.mixkit.co/videos/49845/49845-720.mp4',
+  heroMusic: 'https://assets.mixkit.co/music/657/657.mp3', // Mixkit "Skyline" (free license)
   heroButtonLabel: 'Get Started',
   heroButtonLink: '#spaces',
   projectsTitle: 'Spaces We’ve Shaped',

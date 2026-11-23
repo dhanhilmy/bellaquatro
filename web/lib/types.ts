@@ -82,6 +82,8 @@ export type HomePage = {
   heroImage?: Img
   heroButtonLabel?: string
   heroButtonLink?: string
+  heroVideo?: string | null // file URL
+  heroMusic?: string | null // file URL
   projectsTitle?: string
   projectsText?: string
   partnersTitle?: string
