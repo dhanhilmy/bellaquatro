@@ -33,7 +33,7 @@ export default function Header({siteName}: {siteName: string}) {
     <header className="sticky top-0 z-40 bg-olive shadow-[0_4px_12px_rgba(0,0,0,0.25)]">
       <div className="wrap flex h-28 items-center justify-between max-lg:h-20 max-md:h-16">
         <Link href="/" aria-label={`${siteName} home`}>
-          <Logo name={siteName} className="text-[34px] max-md:text-[26px]" />
+          <Logo name={siteName} className="h-[34px] max-md:h-[26px]" />
         </Link>
         <nav className="flex gap-[4.5rem] text-lg max-xl:gap-12 max-lg:hidden">
           {NAV.map((n) => (

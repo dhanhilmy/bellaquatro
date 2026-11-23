@@ -1,4 +1,4 @@
-# Bellaquatro — concept site
+# Bellaquattro — concept site
 
 A portfolio build of a showroom website for premium architectural surface materials (Polyrock, Textured Paper, HPL Bendable and more), based on an Adobe XD design by Gerdy Ade Irfandi. Products and projects are managed in **Sanity**. The site is a **Next.js static export** served as static assets on **Cloudflare Workers**.
 

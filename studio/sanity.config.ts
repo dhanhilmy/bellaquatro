@@ -9,7 +9,7 @@ import {dashboardTool} from './tools/dashboard'
 
 export default defineConfig({
   name: 'default',
-  title: 'Bellaquatro',
+  title: 'Bellaquattro',
   icon: StudioIcon,
   theme,
   projectId: process.env.SANITY_STUDIO_PROJECT_ID || 'w6gdd0ds',

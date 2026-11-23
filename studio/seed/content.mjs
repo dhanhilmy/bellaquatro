@@ -1,4 +1,4 @@
-// Fictional sample content for the Bellaquatro concept site.
+// Fictional sample content for the Bellaquattro concept site.
 // Used for: (1) Sanity dataset import (build-seed.mjs) and (2) the web app's local-data mode (content.json).
 // All photos are free Unsplash images; company details are placeholders.
 
@@ -55,15 +55,15 @@ const IMG = {
 const img = (url, alt) => ({url, alt})
 
 export const settings = {
-  siteName: 'Bellaquatro',
+  siteName: 'Bellaquattro',
   tagline: 'your personal oasis awaits',
-  ctaTitle: 'Ready to start a new project with Bellaquatro?',
+  ctaTitle: 'Ready to start a new project with Bellaquattro?',
   ctaButton: 'Start Create Now',
-  copyright: 'Bellaquatro Concept',
+  copyright: 'Bellaquattro Concept',
   whatsappNumber: '6287875284375',
   whatsappTemplate:
-    'Hello Bellaquatro, I would like to order:\n\nProduct: {product}\nType: {type}\nOption: {option}\n\n{url}',
-  whatsappGeneral: 'Hello Bellaquatro, I would like to ask about your products.',
+    'Hello Bellaquattro, I would like to order:\n\nProduct: {product}\nType: {type}\nOption: {option}\n\n{url}',
+  whatsappGeneral: 'Hello Bellaquattro, I would like to ask about your products.',
   address: 'Jl. Contoh Raya No. 12\nKebayoran Baru, Jakarta Selatan\nJakarta, Indonesia 12345',
   openingHours: [
     {days: 'Monday – Friday', time: '9AM – 5PM'},
@@ -75,7 +75,7 @@ export const settings = {
   mapsEmbedUrl: 'https://maps.google.com/maps?q=Kebayoran%20Baru%20Jakarta&z=15&output=embed',
   footerNote: 'Concept project — not an official company website. Sample data and stock photos.',
   seo: {
-    title: 'Bellaquatro — Architectural Surface Materials',
+    title: 'Bellaquattro — Architectural Surface Materials',
     description:
       'Concept showroom for premium architectural surface materials: Polyrock, Textured Paper, HPL Bendable and more.',
   },
@@ -383,7 +383,7 @@ export const projectsPage = {
 export const aboutPage = {
   heroTitle: 'Know Us More',
   heroText:
-    'Bellaquatro is a concept showroom for high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation and sustainability. We curate materials that meet the aesthetic and functional needs of residential and commercial projects, and give designers, architects and homeowners the tools to bring their vision to life.',
+    'Bellaquattro is a concept showroom for high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation and sustainability. We curate materials that meet the aesthetic and functional needs of residential and commercial projects, and give designers, architects and homeowners the tools to bring their vision to life.',
   heroImage: img(IMG.darkWall, 'Dark textured interior wall'),
   stats: [
     {value: '10+', label: 'Years of Experience'},
@@ -394,7 +394,7 @@ export const aboutPage = {
   reasonsTitle: 'The Reason Clients Choose Us',
   // designer's revision: a longer text so the column beside the four reasons looks full
   reasonsText:
-    'Bellaquatro is a premier provider of high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation, and sustainability. Since our inception, we have been at the forefront of delivering cutting-edge materials that meet the aesthetic and functional needs of both residential and commercial projects. Our range of products is carefully curated to offer designers, architects, and homeowners the tools they need to create unique environments that reflect their vision and style.',
+    'Bellaquattro is a premier provider of high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation, and sustainability. Since our inception, we have been at the forefront of delivering cutting-edge materials that meet the aesthetic and functional needs of both residential and commercial projects. Our range of products is carefully curated to offer designers, architects, and homeowners the tools they need to create unique environments that reflect their vision and style.',
   reasons: [
     {title: 'Unmatched Product Quality', text: 'Every collection is tested for humidity, UV and daily wear in tropical climates.'},
     {title: 'Innovative Solutions', text: 'Flexible veneers and bendable laminates make curved and complex surfaces possible.'},

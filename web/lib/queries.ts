@@ -8,7 +8,7 @@ const img = `{"url": asset->url, alt, "assetId": asset->_id, crop, hotspot}`
 const seo = `"seo": seo{title, description, "image": image${img}}`
 const card = `{"slug": slug.current, name, typeLabel, "category": category->{"slug": slug.current, name}, "image": gallery[0]${img}, isNew, order}`
 
-export const settingsQuery = `*[_id == "siteSettings"][0]{"siteName": coalesce(siteName, "Bellaquatro"), tagline, ctaTitle, ctaButton, copyright, "whatsappNumber": coalesce(whatsappNumber, ""), whatsappTemplate, whatsappGeneral, address, "openingHours": ${list("openingHours[]{days, time}")}, email, instagram, mapsUrl, mapsEmbedUrl, footerNote, ${seo}}`
+export const settingsQuery = `*[_id == "siteSettings"][0]{"siteName": coalesce(siteName, "Bellaquattro"), tagline, ctaTitle, ctaButton, copyright, "whatsappNumber": coalesce(whatsappNumber, ""), whatsappTemplate, whatsappGeneral, address, "openingHours": ${list("openingHours[]{days, time}")}, email, instagram, mapsUrl, mapsEmbedUrl, footerNote, ${seo}}`
 
 export const categoriesQuery = `*[_type == "category"] | order(order asc){"slug": slug.current, name, description, "coverImage": coverImage${img}, order}`
 

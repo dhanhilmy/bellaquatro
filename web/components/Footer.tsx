@@ -41,7 +41,7 @@ export default function Footer({settings: s}: {settings: Settings}) {
       <div className="wrap py-12 max-md:pb-6">
         <div className="grid-12 items-start max-xl:gap-y-12 max-md:gap-y-10">
           <div className="col-span-4 pt-10 max-xl:col-span-full max-xl:pt-4">
-            <Logo name={s.siteName} className="text-[56px] leading-none max-md:text-[40px]" />
+            <Logo name={s.siteName} className="h-[56px] max-md:h-[40px]" />
             <p className="mt-2 pl-12 text-xl text-gold max-md:pl-8 max-md:text-lg">{s.tagline}</p>
           </div>
           <div className="col-span-5 flex gap-9 max-lg:col-span-full max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6 max-sm:gap-y-8">

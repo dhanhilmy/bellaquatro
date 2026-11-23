@@ -111,7 +111,7 @@ export function DashboardView({userName, stats, error, now, siteUrl, TypeLink, D
 
         <S.Hero $image={sized(stats?.hero, 1600, 400)}>
           <S.HeroText>
-            <S.Eyebrow $light>Bellaquatro · Content Studio</S.Eyebrow>
+            <S.Eyebrow $light>Bellaquattro · Content Studio</S.Eyebrow>
             <h2>Curate your world of materials.</h2>
             <p>Publishing rebuilds the website automatically. Changes go live in about 2 minutes.</p>
             <S.HeroActions>
