@@ -11,9 +11,9 @@ export default async function ProductsPage() {
   const [home, categories, products] = await Promise.all([getHomePage(), getCategories(), getProductCards()])
   return (
     <>
-      <PageIntro title={home.designersPickTitle} text={home.designersPickText} />
+      <PageIntro grid title={home.designersPickTitle} text={home.designersPickText} />
       <CategoryTiles categories={categories} />
-      <CatalogLayout kind="products" groups={productGroups(categories)}>
+      <CatalogLayout grid kind="products" groups={productGroups(categories)}>
         <ProductCatalog title="All Products" products={products} categories={categories} />
       </CatalogLayout>
     </>

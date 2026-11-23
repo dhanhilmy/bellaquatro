@@ -9,6 +9,8 @@ type Item = {label: string; href: string}
 type Props = {
   kind: 'products' | 'projects'
   groups: Item[] // categories or locations
+  /** Two-column sidebar on the 12-column grid: tighter spacing, and the search lives in the listing bar. */
+  compact?: boolean
 }
 
 function Tt() {
@@ -26,7 +28,7 @@ function Tt() {
   )
 }
 
-export default function SideNav({kind, groups}: Props) {
+export default function SideNav({kind, groups, compact}: Props) {
   const pathname = usePathname() || ''
   const params = useSearchParams()
   const router = useRouter()
@@ -61,14 +63,41 @@ export default function SideNav({kind, groups}: Props) {
   const top = 'block text-lg font-bold text-white hover:text-gold'
   const sub = (active: boolean) => `block text-lg ${active ? 'font-bold text-gold' : 'text-white hover:text-gold'}`
 
+  // The sub-links sit under the section being browsed: under Products on product pages and under
+  // Projects on project pages (designer's revision).
+  const tree = (
+    <div className={`space-y-[26px] ${compact ? 'pl-5' : 'pl-14'}`}>
+      <Link href={newHref} className={sub(isNewActive)}>
+        New {isProducts ? 'Product' : 'Project'}
+      </Link>
+      <Link href={base} className={sub(isAllActive)}>
+        All {isProducts ? 'Products' : 'Projects'}
+      </Link>
+      <ul className={`space-y-5 border-l border-white/40 ${compact ? 'ml-1 pl-5' : 'ml-4 pl-7'}`}>
+        {groups.map((g) => (
+          <li key={g.href}>
+            <Link href={g.href} className={sub(isGroupActive(g.href))}>
+              {g.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+
   return (
-    <aside className="relative w-[477px] shrink-0 self-start overflow-hidden rounded-t-base bg-olive max-xl:w-[340px] max-lg:w-full max-lg:self-stretch">
+    <aside
+      className={`relative self-start overflow-hidden rounded-t-base bg-olive max-lg:self-stretch ${
+        compact ? 'col-span-2 max-xl:col-span-3 max-lg:col-span-full' : 'w-[477px] shrink-0 max-xl:w-[340px] max-lg:w-full'
+      }`}
+    >
       <div className="flex h-[83px] bg-mist max-md:h-14">
-        <div className="flex w-[239px] max-xl:w-[170px] items-center justify-center rounded-tl-base bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase">
+        <div className={`flex ${compact ? 'w-full max-lg:w-[170px]' : 'w-[239px] max-xl:w-[170px]'} items-center justify-center rounded-tl-base bg-gradient-to-b from-[#585a4d] to-olive text-sm font-bold tracking-[0.5em] text-white uppercase`}>
           {kind}
         </div>
       </div>
-      <div className="relative px-16 pt-11 pb-14 max-xl:px-9 max-lg:py-6 max-md:px-5">
+      <div className={`relative pt-11 pb-14 max-lg:py-6 max-md:px-5 ${compact ? 'pr-5 pl-11 max-xl:px-9' : 'px-16 max-xl:px-9'}`}>
+        {!compact && (
         <form onSubmit={submit} className="flex h-[45px] w-[345px] overflow-hidden rounded-base bg-white max-xl:w-full" role="search">
           <input
             value={q}
@@ -81,44 +110,30 @@ export default function SideNav({kind, groups}: Props) {
             <SearchIcon className="size-4" />
           </button>
         </form>
+        )}
 
         <button
           type="button"
           onClick={() => setNavOpen((o) => !o)}
           aria-expanded={navOpen}
           aria-controls="catalog-nav"
-          className="mt-5 flex w-full items-center justify-between text-lg font-bold text-white lg:hidden"
+          className={`flex w-full items-center justify-between text-lg font-bold text-white lg:hidden ${compact ? '' : 'mt-5'}`}
         >
           Browse {isProducts ? 'categories' : 'locations'}
           <ChevronIcon dir={navOpen ? 'up' : 'down'} className="size-5" />
         </button>
-        <nav id="catalog-nav" className={`relative z-10 mt-10 space-y-[26px] max-lg:mt-6 ${navOpen ? '' : 'max-lg:hidden'}`}>
+        <nav id="catalog-nav" className={`relative z-10 space-y-[26px] max-lg:mt-6 ${compact ? '' : 'mt-10'} ${navOpen ? '' : 'max-lg:hidden'}`}>
           <Link href="/" className={top}>
             Home
           </Link>
           <Link href="/products/" className={top}>
             Products
           </Link>
+          {isProducts && tree}
           <Link href="/projects/" className={top}>
             Projects
           </Link>
-          <div className="space-y-[26px] pl-14">
-            <Link href={newHref} className={sub(isNewActive)}>
-              New {isProducts ? 'Product' : 'Project'}
-            </Link>
-            <Link href={base} className={sub(isAllActive)}>
-              All {isProducts ? 'Products' : 'Projects'}
-            </Link>
-            <ul className="ml-4 space-y-5 border-l border-white/40 pl-7">
-              {groups.map((g) => (
-                <li key={g.href}>
-                  <Link href={g.href} className={sub(isGroupActive(g.href))}>
-                    {g.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {!isProducts && tree}
           <Link href="/about/" className={top}>
             About
           </Link>
@@ -126,7 +141,7 @@ export default function SideNav({kind, groups}: Props) {
             Contact
           </Link>
         </nav>
-        <Tt />
+        {!compact && <Tt />}
       </div>
     </aside>
   )

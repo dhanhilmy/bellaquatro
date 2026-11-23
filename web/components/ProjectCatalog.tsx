@@ -1,4 +1,5 @@
 'use client'
+import {useRouter} from 'next/navigation'
 import ListingBar from './ListingBar'
 import ProjectCard from './ProjectCard'
 import {matches, useListingParams} from './useListingParams'
@@ -13,6 +14,9 @@ const SORTS = [
 
 export default function ProjectCatalog({projects, locations}: {projects: Project[]; locations: Location[]}) {
   const {selected, sort, q, setFilters, setSort, clearQuery} = useListingParams(['location', 'status'], 'newest')
+  const router = useRouter()
+  // Search covers every project, as the sidebar search did.
+  const search = (term: string) => router.push(term ? `/projects/?q=${encodeURIComponent(term)}` : '/projects/')
 
   const items = projects
     .filter((p) => !selected.location.length || selected.location.includes(p.location.slug))
@@ -32,7 +36,8 @@ export default function ProjectCatalog({projects, locations}: {projects: Project
     : 'All Projects'
 
   return (
-    <div className="min-w-0 flex-1">
+    // columns 3–12 of the page grid (the sidebar takes 1–2)
+    <div className="col-span-10 min-w-0 max-xl:col-span-5 max-lg:col-span-full">
       <ListingBar
         title={title}
         count={items.length}
@@ -54,9 +59,11 @@ export default function ProjectCatalog({projects, locations}: {projects: Project
         onApplySort={setSort}
         query={q}
         onClearQuery={clearQuery}
+        onSearch={search}
       />
       {items.length ? (
-        <div className="mt-7 grid grid-cols-4 gap-[18px] max-xl:grid-cols-3 max-md:mt-4 max-md:grid-cols-2 max-md:gap-3">
+        // five cards a row, each spanning two of the page's columns 3–12
+        <div className="mt-7 grid grid-cols-5 gap-[var(--grid-gutter)] max-xl:grid-cols-3 max-xl:gap-[18px] max-md:mt-4 max-md:grid-cols-2 max-md:gap-3">
           {items.map((p) => (
             <ProjectCard key={p.slug} project={p} />
           ))}

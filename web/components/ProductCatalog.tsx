@@ -1,4 +1,5 @@
 'use client'
+import {useRouter} from 'next/navigation'
 import ListingBar from './ListingBar'
 import ProductCard, {productTitle} from './ProductCard'
 import {matches, useListingParams} from './useListingParams'
@@ -19,6 +20,9 @@ export default function ProductCatalog({
   products: P[]
   categories: Category[]
 }) {
+  const router = useRouter()
+  // Search covers every product, as the sidebar search did, so it starts from /products/.
+  const search = (term: string) => router.push(term ? `/products/?q=${encodeURIComponent(term)}` : '/products/')
   const {selected, sort, q, setFilters, setSort, clearQuery} = useListingParams(['category'], 'newest')
 
   const present = new Set(products.map((p) => p.category.slug))
@@ -34,7 +38,8 @@ export default function ProductCatalog({
     })
 
   return (
-    <div className="min-w-0 flex-1">
+    // columns 3–12 of the page grid (the sidebar takes 1–2)
+    <div className="col-span-10 min-w-0 max-xl:col-span-5 max-lg:col-span-full">
       <ListingBar
         title={title}
         count={items.length}
@@ -46,9 +51,11 @@ export default function ProductCatalog({
         onApplySort={setSort}
         query={q}
         onClearQuery={clearQuery}
+        onSearch={search}
       />
       {items.length ? (
-        <div className="mt-4 grid grid-cols-4 gap-4 max-xl:grid-cols-3 max-md:grid-cols-2 max-md:gap-3">
+        // five cards a row, each spanning two of the page's columns 3–12
+        <div className="mt-4 grid grid-cols-5 gap-[var(--grid-gutter)] max-xl:grid-cols-3 max-xl:gap-4 max-md:grid-cols-2 max-md:gap-3">
           {items.map((p) => (
             <ProductCard key={p.slug} product={p} />
           ))}

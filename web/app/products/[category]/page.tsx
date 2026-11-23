@@ -26,9 +26,9 @@ export default async function CategoryPage({params}: {params: Params}) {
   if (!cat) notFound()
   return (
     <>
-      <PageIntro title={cat.name} text={cat.description} />
+      <PageIntro grid title={cat.name} text={cat.description} />
       <CategoryTiles categories={categories} active={cat.slug} />
-      <CatalogLayout kind="products" groups={productGroups(categories)}>
+      <CatalogLayout grid kind="products" groups={productGroups(categories)}>
         <ProductCatalog title={cat.name} products={products.filter((p) => p.category.slug === cat.slug)} categories={categories} />
       </CatalogLayout>
     </>

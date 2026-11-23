@@ -1,6 +1,6 @@
 'use client'
 import {useEffect, useRef, useState} from 'react'
-import {CloseIcon} from './Icons'
+import {CloseIcon, SearchIcon} from './Icons'
 
 export type Option = {value: string; label: string}
 export type FilterGroup = {key: string; title: string; options: Option[]}
@@ -41,10 +41,13 @@ type Props = {
   onApplySort: (s: string) => void
   query?: string
   onClearQuery?: () => void
+  /** Adds a search button next to filter and sort (product listings). */
+  onSearch?: (q: string) => void
 }
 
 export default function ListingBar(props: Props) {
-  const [open, setOpen] = useState<'filter' | 'sort' | null>(null)
+  const [open, setOpen] = useState<'filter' | 'sort' | 'search' | null>(null)
+  const [term, setTerm] = useState(props.query ?? '')
   const [draft, setDraft] = useState(props.selected)
   const [draftSort, setDraftSort] = useState(props.sort)
   const ref = useRef<HTMLDivElement>(null)
@@ -61,9 +64,10 @@ export default function ListingBar(props: Props) {
     }
   }, [open])
 
-  const toggle = (which: 'filter' | 'sort') => {
+  const toggle = (which: 'filter' | 'sort' | 'search') => {
     setDraft(props.selected)
     setDraftSort(props.sort)
+    setTerm(props.query ?? '')
     setOpen((o) => (o === which ? null : which))
   }
 
@@ -75,12 +79,16 @@ export default function ListingBar(props: Props) {
 
   const activeFilters = Object.values(props.selected).flat().length
 
+  const iconBtn = (which: 'filter' | 'sort' | 'search') =>
+    `relative grid size-[38px] place-items-center rounded-full border-2 border-white text-white ${open === which ? 'bg-white/20' : ''}`
   const panel = 'absolute top-full right-0 z-30 w-[210px] rounded-base bg-gold p-6 text-white shadow-[0_6px_16px_rgba(0,0,0,0.25)]'
   const btn = 'mt-3 h-9 w-full rounded-base text-xs font-bold'
 
   return (
     <div className="flex h-[79px] items-stretch max-md:h-16" ref={ref}>
-      <div className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-base px-8 max-md:gap-2 max-md:px-4">
+      <div
+        className="bar-fade flex min-w-0 flex-1 items-center gap-4 rounded-l-base px-8 max-md:gap-2 max-md:px-4"
+      >
         <h2 className="truncate text-2xl font-bold text-ink max-md:text-lg">{props.title}</h2>
         <span className="shrink-0 text-sm text-muted">({props.count})</span>
         {props.query && (
@@ -92,15 +100,18 @@ export default function ListingBar(props: Props) {
           </button>
         )}
       </div>
-      <div className="relative flex w-[122px] shrink-0 items-center justify-center gap-2 rounded-r-base bg-gold">
+      <div className={`relative flex shrink-0 items-center justify-center gap-2 rounded-r-base bg-gold ${props.onSearch ? 'px-5 max-md:px-3' : 'w-[122px]'}`}>
+        {props.onSearch && (
+          <button onClick={() => toggle('search')} aria-expanded={open === 'search'} aria-label="Search" className={iconBtn('search')}>
+            <SearchIcon className="size-[18px]" />
+          </button>
+        )}
         {props.filters.length > 0 && (
           <button
             onClick={() => toggle('filter')}
             aria-expanded={open === 'filter'}
             aria-label="Filter"
-            className={`relative grid size-[38px] place-items-center rounded-full border-2 border-white text-white ${
-              open === 'filter' ? 'bg-white/20' : ''
-            }`}
+            className={iconBtn('filter')}
           >
             <FilterGlyph />
             {activeFilters > 0 && (
@@ -114,12 +125,42 @@ export default function ListingBar(props: Props) {
           onClick={() => toggle('sort')}
           aria-expanded={open === 'sort'}
           aria-label="Sort"
-          className={`grid size-[38px] place-items-center rounded-full border-2 border-white text-white ${
-            open === 'sort' ? 'bg-white/20' : ''
-          }`}
+          className={iconBtn('sort')}
         >
           <SortGlyph />
         </button>
+
+        {open === 'search' && props.onSearch && (
+          <form
+            className={`${panel} w-[300px] max-md:w-[min(300px,calc(100vw-40px))]`}
+            role="search"
+            onSubmit={(e) => {
+              e.preventDefault()
+              props.onSearch?.(term.trim())
+              setOpen(null)
+            }}
+          >
+            <div className="mb-4 flex items-center justify-between">
+              <label htmlFor="listing-search" className="font-bold">
+                Search
+              </label>
+              <button type="button" onClick={() => setOpen(null)} aria-label="Close">
+                <CloseIcon className="size-4" />
+              </button>
+            </div>
+            <input
+              id="listing-search"
+              autoFocus
+              value={term}
+              onChange={(e) => setTerm(e.target.value)}
+              placeholder="looking for something?"
+              className="h-10 w-full rounded-base bg-white px-3 text-sm text-ink placeholder:text-muted/70 focus:outline-none max-md:text-base"
+            />
+            <button type="submit" className={`${btn} mt-4 bg-white text-gold`}>
+              Search
+            </button>
+          </form>
+        )}
 
         {open === 'sort' && (
           <div className={panel} role="dialog" aria-label="Sort by">

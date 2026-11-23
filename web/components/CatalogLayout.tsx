@@ -1,9 +1,24 @@
 import {Suspense} from 'react'
 import SideNav from './SideNav'
 
-type Props = {kind: 'products' | 'projects'; groups: {label: string; href: string}[]; children: React.ReactNode}
+type Props = {
+  kind: 'products' | 'projects'
+  groups: {label: string; href: string}[]
+  children: React.ReactNode
+  /** Product and project listings (designer's revision): sidebar on columns 1–2, listing on 3–12, search in the listing bar. */
+  grid?: boolean
+}
 
-export default function CatalogLayout({kind, groups, children}: Props) {
+export default function CatalogLayout({kind, groups, children, grid}: Props) {
+  if (grid)
+    return (
+      <section className="wrap grid-12 items-start gap-y-8 pt-12 pb-9 max-md:pt-8">
+        <Suspense fallback={<div className="col-span-2 max-xl:col-span-3 max-lg:col-span-full" />}>
+          <SideNav kind={kind} groups={groups} compact />
+        </Suspense>
+        <Suspense fallback={<div className="col-span-10 max-xl:col-span-5 max-lg:col-span-full" />}>{children}</Suspense>
+      </section>
+    )
   return (
     <section className="wrap flex items-start gap-[75px] pt-12 pb-9 max-xl:gap-10 max-lg:flex-col max-lg:items-stretch max-lg:gap-8 max-md:pt-8">
       <Suspense fallback={<div className="w-[477px] shrink-0 max-xl:w-[340px] max-lg:w-full" />}>

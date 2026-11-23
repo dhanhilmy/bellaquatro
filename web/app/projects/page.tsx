@@ -15,10 +15,10 @@ export default async function ProjectsPage() {
   const [page, projects, locations] = await Promise.all([getProjectsPage(), getProjects(), getLocations()])
   return (
     <>
-      <PageIntro title={page.title} text={page.text} />
+      <PageIntro grid title={page.title} text={page.text} />
       <ProjectsHeroSlider projects={projects.filter((p) => p.showOnHome)} />
       <div className="pt-[50px]">
-        <CatalogLayout kind="projects" groups={projectGroups(locations)}>
+        <CatalogLayout grid kind="projects" groups={projectGroups(locations)}>
           <ProjectCatalog projects={projects} locations={locations} />
         </CatalogLayout>
       </div>
