@@ -392,8 +392,9 @@ export const aboutPage = {
   ],
   featureImage: img(IMG.flutedKitchen, 'Kitchen with fluted wall panels'),
   reasonsTitle: 'The Reason Clients Choose Us',
+  // designer's revision: a longer text so the column beside the four reasons looks full
   reasonsText:
-    'We combine a curated material library with our own installation team, so what you approve in the showroom is exactly what ends up on your wall.',
+    'Bellaquatro is a premier provider of high-end architectural materials, dedicated to transforming spaces with a blend of luxury, innovation, and sustainability. Since our inception, we have been at the forefront of delivering cutting-edge materials that meet the aesthetic and functional needs of both residential and commercial projects. Our range of products is carefully curated to offer designers, architects, and homeowners the tools they need to create unique environments that reflect their vision and style.',
   reasons: [
     {title: 'Unmatched Product Quality', text: 'Every collection is tested for humidity, UV and daily wear in tropical climates.'},
     {title: 'Innovative Solutions', text: 'Flexible veneers and bendable laminates make curved and complex surfaces possible.'},
